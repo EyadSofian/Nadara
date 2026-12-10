@@ -4,7 +4,7 @@ import type { PriceNote } from "./types";
  * English translations and audience classification for every `notes_ar` entry in
  * data/prices.json. Arabic text is matched verbatim (enforced by tests) so the
  * canonical JSON is never edited. "internal" notes are editor instructions from the
- * transcription and are shown in the admin only, never to visitors.
+ * transcription and are never shown to visitors.
  */
 export const NOTE_ANNOTATIONS: Record<string, PriceNote[]> = {
   filler: [

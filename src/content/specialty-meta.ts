@@ -20,3 +20,16 @@ export const SPECIALTY_TINTS: Record<string, [string, string]> = {
   nutrition: ["#f4e8dd", "#f6e1ea"],
   "plastic-surgery": ["#eedbe6", "#f6ebe5"],
 };
+
+/**
+ * AI-generated still-life illustrations (no people), supplied by the site owner.
+ * Always shown with an "AI illustration" label. Specialties without an entry keep the gradient artwork.
+ */
+export const SPECIALTY_IMAGES: Partial<Record<string, string>> = {
+  laser: "/images/specialties/laser.webp",
+  aesthetics: "/images/specialties/aesthetics.webp",
+  skin: "/images/specialties/skin.webp",
+  hair: "/images/specialties/hair.webp",
+  nutrition: "/images/specialties/nutrition.webp",
+  "plastic-surgery": "/images/specialties/plastic-surgery.webp",
+};

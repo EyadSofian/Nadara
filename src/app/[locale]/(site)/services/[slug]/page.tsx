@@ -6,7 +6,7 @@ import { PageHeader } from "@/components/page-header";
 import { ButtonLink, Container, Section } from "@/components/ui/primitives";
 import { PriceGroupCard } from "@/components/offers/price-group";
 import { FaqList } from "@/components/faq-list";
-import { SPECIALTY_ICONS } from "@/content/specialty-meta";
+import { SPECIALTY_ICONS, SPECIALTY_IMAGES } from "@/content/specialty-meta";
 import { techForSpecialty } from "@/content/technology";
 import { CLINIC, getBranches, getSpecialties, getSpecialty } from "@/lib/data/clinic";
 import { getPriceGroupsForSpecialty } from "@/lib/data/prices";
@@ -40,6 +40,7 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
   const branches = getBranches();
   const tech = techForSpecialty(s.id);
   const Icon = SPECIALTY_ICONS[s.id];
+  const img = SPECIALTY_IMAGES[s.id];
   const faqs = (tf.raw("items") as { q: string; a: string }[]).filter((_, i) => [0, 1, 2].includes(i));
   const name = ar ? s.nameAr : s.nameEn;
 
@@ -62,6 +63,12 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
       <Section className="pt-6 sm:pt-8 lg:pt-10">
         <Container className="grid gap-10 lg:grid-cols-12">
           <div className="space-y-10 lg:col-span-8">
+            {img && (
+              <figure className="relative aspect-[3/2] overflow-hidden rounded-[var(--radius-panel)] bg-blush ring-1 ring-line sm:aspect-[21/9]">
+                <Image src={img} alt="" fill priority sizes="(min-width: 1024px) 860px, 100vw" className="object-cover" />
+                <figcaption className="absolute bottom-3 end-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-ink/80 backdrop-blur">{tc("aiIllustration")}</figcaption>
+              </figure>
+            )}
             <section aria-labelledby="what">
               <h2 id="what" className="flex items-center gap-3 text-2xl font-semibold text-plum">
                 <span className="grid size-11 place-items-center rounded-2xl bg-white text-burgundy ring-1 ring-line">{Icon && <Icon className="size-5" aria-hidden="true" />}</span>

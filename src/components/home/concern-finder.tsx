@@ -5,7 +5,8 @@ import { useLocale, useTranslations } from "next-intl";
 import { useId, useMemo, useState } from "react";
 import { Link } from "@/i18n/navigation";
 import { CONCERNS } from "@/content/concerns";
-import { SPECIALTY_ICONS } from "@/content/specialty-meta";
+import Image from "next/image";
+import { SPECIALTY_ICONS, SPECIALTY_IMAGES } from "@/content/specialty-meta";
 
 export interface FinderData {
   specialties: { id: string; nameAr: string; nameEn: string; descriptionAr: string; descriptionEn: string; keywords: string[] }[];
@@ -26,6 +27,7 @@ const norm = (s: string) =>
 export function ConcernFinder({ data }: { data: FinderData }) {
   const t = useTranslations("concerns");
   const th = useTranslations("home");
+  const tc = useTranslations("common");
   const locale = useLocale();
   const ar = locale === "ar";
   const [concern, setConcern] = useState<string>("all");
@@ -95,8 +97,15 @@ export function ConcernFinder({ data }: { data: FinderData }) {
         <ul className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {results.map(({ s, groups }) => {
             const Icon = SPECIALTY_ICONS[s.id];
+            const img = SPECIALTY_IMAGES[s.id];
             return (
               <li key={s.id} className="flex flex-col rounded-3xl bg-ivory/70 p-5 ring-1 ring-line">
+                {img && (
+                  <div className="relative -mx-2 -mt-2 mb-4 h-36 overflow-hidden rounded-2xl bg-blush">
+                    <Image src={img} alt="" fill sizes="(min-width: 1280px) 400px, (min-width: 768px) 50vw, 100vw" className="object-cover" />
+                    <span className="absolute bottom-2.5 end-2.5 rounded-full bg-white/85 px-2.5 py-1 text-[0.6875rem] font-medium text-ink/80 backdrop-blur">{tc("aiIllustration")}</span>
+                  </div>
+                )}
                 <div className="flex items-center gap-3">
                   <span className="grid size-10 place-items-center rounded-xl bg-white text-burgundy ring-1 ring-line">{Icon && <Icon className="size-5" aria-hidden="true" />}</span>
                   <Link href={`/services/${s.id}`} className="font-semibold text-plum underline-offset-4 hover:underline">

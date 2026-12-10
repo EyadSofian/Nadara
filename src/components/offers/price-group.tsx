@@ -172,7 +172,7 @@ export function PriceGroupCard({
               </p>
               <ul className="mt-1 list-disc space-y-1 ps-5">
                 {publicNotes.map((n) => (
-                  <li key={n.ar}>{ar ? n.ar : n.en}</li>
+                  <li key={n.ar}>{ar ? spaceArabicWaw(n.ar) : n.en}</li>
                 ))}
               </ul>
             </div>
@@ -181,4 +181,9 @@ export function PriceGroupCard({
       )}
     </article>
   );
+}
+
+/** Source notes glue "و" to Latin brand names ("وElement"), which breaks bidi rendering. Display-only fix. */
+function spaceArabicWaw(text: string) {
+  return text.replace(/(^|\s)و(?=[A-Za-z])/g, "$1و ");
 }

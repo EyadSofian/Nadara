@@ -179,3 +179,16 @@ describe("messages", () => {
     expect(vals(en).filter((v) => !v.trim())).toEqual([]);
   });
 });
+
+import { existsSync as fileExists } from "node:fs";
+import { SPECIALTY_IMAGES } from "@/content/specialty-meta";
+
+describe("specialty images", () => {
+  it("every configured image exists and maps to a real specialty", () => {
+    const ids = new Set(getSpecialties().map((s) => s.id));
+    for (const [id, src] of Object.entries(SPECIALTY_IMAGES)) {
+      expect(ids.has(id)).toBe(true);
+      expect(fileExists(`public${src}`)).toBe(true);
+    }
+  });
+});
