@@ -1,0 +1,970 @@
+{
+  "currency": "EGP",
+  "source_status": "user_supplied_posters_undated",
+  "publish_as_active_offers": false,
+  "group_count": 17,
+  "row_count": 74,
+  "groups": [
+    {
+      "id": "filler",
+      "name_ar": "الفيلر",
+      "name_en": "Filler",
+      "source": "assets/original-price-posters/11.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [
+        "الاستخدامات في الإعلان: الشفايف، الخدود، الجولين، تجويف العيون.",
+        "مدة الفيلر المعلنة من 7 شهور حتى سنة؛ ليست ضمانًا للنتيجة.",
+        "اسألي على خصم 2 سرنجة فيلر متشابهة أو مختلفة؛ القيمة غير محددة."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "filler-01",
+          "name_ar": "Stylage M",
+          "name_en": "Stylage M",
+          "prices_egp": {
+            "before": 6850,
+            "offer": 6350
+          }
+        },
+        {
+          "id": "filler-02",
+          "name_ar": "Stylage XL",
+          "name_en": "Stylage XL",
+          "prices_egp": {
+            "before": 7250,
+            "offer": 6900
+          }
+        },
+        {
+          "id": "filler-03",
+          "name_ar": "Stylage XXL",
+          "name_en": "Stylage XXL",
+          "prices_egp": {
+            "before": 7900,
+            "offer": 7600
+          }
+        },
+        {
+          "id": "filler-04",
+          "name_ar": "Neauvia",
+          "name_en": "Neauvia",
+          "prices_egp": {
+            "before": 7500,
+            "offer": 6800
+          }
+        },
+        {
+          "id": "filler-05",
+          "name_ar": "Korean filler",
+          "name_en": "Korean filler",
+          "prices_egp": {
+            "before": 6200,
+            "offer": 5500
+          }
+        }
+      ]
+    },
+    {
+      "id": "laser-pulses",
+      "name_ar": "كوانتا دويتو الإيطالي",
+      "name_en": "Quanta Duetto laser pulses",
+      "source": "assets/original-price-posters/3.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [],
+      "branch_id": "station",
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "laser-pulses-01",
+          "name_ar": "500 نبضة",
+          "name_en": "500 pulses",
+          "prices_egp": {
+            "before": 450,
+            "offer": 380
+          },
+          "pulses": 500
+        },
+        {
+          "id": "laser-pulses-02",
+          "name_ar": "1000 نبضة",
+          "name_en": "1000 pulses",
+          "prices_egp": {
+            "before": 850,
+            "offer": 750
+          },
+          "pulses": 1000
+        },
+        {
+          "id": "laser-pulses-03",
+          "name_ar": "2000 نبضة",
+          "name_en": "2000 pulses",
+          "prices_egp": {
+            "before": 1700,
+            "offer": 1400
+          },
+          "pulses": 2000
+        },
+        {
+          "id": "laser-pulses-04",
+          "name_ar": "3000 نبضة",
+          "name_en": "3000 pulses",
+          "prices_egp": {
+            "before": 2250,
+            "offer": 2000
+          },
+          "pulses": 3000
+        },
+        {
+          "id": "laser-pulses-05",
+          "name_ar": "4000 نبضة",
+          "name_en": "4000 pulses",
+          "prices_egp": {
+            "before": 3000,
+            "offer": 2640
+          },
+          "pulses": 4000
+        },
+        {
+          "id": "laser-pulses-06",
+          "name_ar": "5000 نبضة",
+          "name_en": "5000 pulses",
+          "prices_egp": {
+            "before": 3750,
+            "offer": 3250
+          },
+          "pulses": 5000
+        },
+        {
+          "id": "laser-pulses-07",
+          "name_ar": "10000 نبضة",
+          "name_en": "10000 pulses",
+          "prices_egp": {
+            "before": 6500,
+            "offer": 6000
+          },
+          "pulses": 10000
+        }
+      ]
+    },
+    {
+      "id": "laser-packages",
+      "name_ar": "باقات إزالة الشعر",
+      "name_en": "Laser hair removal packages",
+      "source": "assets/original-price-posters/4.png",
+      "columns": [
+        "single",
+        "package_3",
+        "package_6"
+      ],
+      "notes_ar": [
+        "الجهازان المذكوران: Quanta Duetto وElement. الفرع غير محدد في الصورة."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "laser-packages-01",
+          "name_ar": "بيكيني + لاين",
+          "name_en": "Bikini + line",
+          "prices_egp": {
+            "single": 300,
+            "package_3": 825,
+            "package_6": 1590
+          }
+        },
+        {
+          "id": "laser-packages-02",
+          "name_ar": "أندر آرم",
+          "name_en": "Underarms",
+          "prices_egp": {
+            "single": 200,
+            "package_3": 540,
+            "package_6": 960
+          }
+        },
+        {
+          "id": "laser-packages-03",
+          "name_ar": "الوجه",
+          "name_en": "Face",
+          "prices_egp": {
+            "single": 250,
+            "package_3": 690,
+            "package_6": 1320
+          }
+        },
+        {
+          "id": "laser-packages-04",
+          "name_ar": "الوجه + الرقبة",
+          "name_en": "Face + neck",
+          "prices_egp": {
+            "single": 320,
+            "package_3": 855,
+            "package_6": 1620
+          }
+        },
+        {
+          "id": "laser-packages-05",
+          "name_ar": "بيكيني + لاين + أندر آرم",
+          "name_en": "Bikini + line + underarms",
+          "prices_egp": {
+            "single": 480,
+            "package_3": 1050,
+            "package_6": 1860
+          }
+        },
+        {
+          "id": "laser-packages-06",
+          "name_ar": "هاف آرم",
+          "name_en": "Half arms",
+          "prices_egp": {
+            "single": 580,
+            "package_3": 1650,
+            "package_6": 3120
+          }
+        },
+        {
+          "id": "laser-packages-07",
+          "name_ar": "هاف ليج",
+          "name_en": "Half legs",
+          "prices_egp": {
+            "single": 950,
+            "package_3": 2700,
+            "package_6": 5280
+          }
+        },
+        {
+          "id": "laser-packages-08",
+          "name_ar": "هاف آرم + هاف ليج + بيكيني + أندر آرم",
+          "name_en": "Half arms + half legs + bikini + underarms",
+          "prices_egp": {
+            "single": 1800,
+            "package_3": 4950,
+            "package_6": 9600
+          }
+        }
+      ]
+    },
+    {
+      "id": "fractional",
+      "name_ar": "الفراكشنال ليزر",
+      "name_en": "CO2 fractional laser",
+      "source": "assets/original-price-posters/5.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [
+        "خصم 10% إضافي لكِ ولصاحبتك عند الحجز معًا حسب الإعلان."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "fractional-01",
+          "name_ar": "فراكشنال فقط (الوجه كامل)",
+          "name_en": "Fractional only (full face)",
+          "prices_egp": {
+            "before": 850,
+            "offer": 650
+          }
+        },
+        {
+          "id": "fractional-02",
+          "name_ar": "فراكشنال + ميزو هيالورونيك وتفتيح",
+          "name_en": "Fractional + hyaluronic and brightening mesotherapy",
+          "prices_egp": {
+            "before": 990,
+            "offer": 750
+          }
+        },
+        {
+          "id": "fractional-03",
+          "name_ar": "فراكشنال + بلازما",
+          "name_en": "Fractional + plasma",
+          "prices_egp": {
+            "before": 1200,
+            "offer": 1000
+          }
+        },
+        {
+          "id": "fractional-04",
+          "name_ar": "فراكشنال + تفتيح + بلازما",
+          "name_en": "Fractional + brightening + plasma",
+          "prices_egp": {
+            "before": 1400,
+            "offer": 1150
+          }
+        },
+        {
+          "id": "fractional-05",
+          "name_ar": "فراكشنال + إكسوزوم",
+          "name_en": "Fractional + exosomes",
+          "prices_egp": {
+            "before": 2500,
+            "offer": 2200
+          }
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "name_ar": "سكين بوستر",
+      "name_en": "Skin booster",
+      "source": "assets/original-price-posters/6.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [
+        "راجع التهجئة التجارية للعنبر مع الإدارة."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "skin-booster-01",
+          "name_ar": "الأمريكي DX",
+          "name_en": "American DX",
+          "prices_egp": {
+            "before": 3000,
+            "offer": 2100
+          }
+        },
+        {
+          "id": "skin-booster-02",
+          "name_ar": "عنبر سافرون (Anber)",
+          "name_en": "Anber / Amber Saffron (poster spelling)",
+          "prices_egp": {
+            "before": 4400,
+            "offer": 3500
+          }
+        },
+        {
+          "id": "skin-booster-03",
+          "name_ar": "بروفايلو (Profhilo)",
+          "name_en": "Profhilo",
+          "prices_egp": {
+            "before": 6700,
+            "offer": 6000
+          }
+        },
+        {
+          "id": "skin-booster-04",
+          "name_ar": "نوفيا هيدرا (Neauvia Hydro)",
+          "name_en": "Neauvia Hydro",
+          "prices_egp": {
+            "before": 5800,
+            "offer": 5500
+          }
+        },
+        {
+          "id": "skin-booster-05",
+          "name_ar": "RRS Hyalift",
+          "name_en": "RRS Hyalift",
+          "prices_egp": {
+            "before": 6500,
+            "offer": 6000
+          }
+        },
+        {
+          "id": "skin-booster-06",
+          "name_ar": "RRS Long Lasting",
+          "name_en": "RRS Long Lasting",
+          "prices_egp": {
+            "before": 7500,
+            "offer": 7000
+          }
+        },
+        {
+          "id": "skin-booster-07",
+          "name_ar": "بروفايلو استراكتورا",
+          "name_en": "Profhilo Structura",
+          "prices_egp": {
+            "before": 8500,
+            "offer": 7600
+          }
+        }
+      ]
+    },
+    {
+      "id": "hair",
+      "name_ar": "العناية بالشعر",
+      "name_en": "Hair care",
+      "source": "assets/original-price-posters/7.png",
+      "columns": [
+        "single",
+        "package_6"
+      ],
+      "notes_ar": [
+        "مسميات الإعلان فقط، يجب اعتماد طبيعة المنتجات والإجراءات طبيًا قبل النشر."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "hair-01",
+          "name_ar": "خلايا جذعية",
+          "name_en": "Stem cells (advertised label)",
+          "prices_egp": {
+            "single": 600,
+            "package_6": 3000
+          }
+        },
+        {
+          "id": "hair-02",
+          "name_ar": "ميزوثيرابي",
+          "name_en": "Mesotherapy",
+          "prices_egp": {
+            "single": 850,
+            "package_6": 4320
+          }
+        },
+        {
+          "id": "hair-03",
+          "name_ar": "جروث فاكتور (DX)",
+          "name_en": "Growth factor (DX)",
+          "prices_egp": {
+            "single": 1400,
+            "package_6": 7200
+          }
+        },
+        {
+          "id": "hair-04",
+          "name_ar": "بلازما (PRP)",
+          "name_en": "PRP",
+          "prices_egp": {
+            "single": 650,
+            "package_6": 3600
+          }
+        },
+        {
+          "id": "hair-05",
+          "name_ar": "بلازما بيوتين",
+          "name_en": "Plasma + biotin",
+          "prices_egp": {
+            "single": 1250,
+            "package_6": 6600
+          }
+        },
+        {
+          "id": "hair-06",
+          "name_ar": "ديرمابن + ميزو",
+          "name_en": "Dermapen + mesotherapy",
+          "prices_egp": {
+            "single": 850,
+            "package_6": 3900
+          }
+        }
+      ]
+    },
+    {
+      "id": "botox",
+      "name_ar": "حقن البوتوكس",
+      "name_en": "Botulinum toxin injections",
+      "source": "assets/original-price-posters/8.png",
+      "columns": [
+        "areas_2",
+        "areas_3"
+      ],
+      "notes_ar": [],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "botox-01",
+          "name_ar": "ريفينكس (Refinex)",
+          "name_en": "Refinex",
+          "prices_egp": {
+            "areas_2": 2250,
+            "areas_3": 3200
+          }
+        },
+        {
+          "id": "botox-02",
+          "name_ar": "ميتوكس (Metox)",
+          "name_en": "Metox",
+          "prices_egp": {
+            "areas_2": 3900,
+            "areas_3": 4250
+          }
+        },
+        {
+          "id": "botox-03",
+          "name_ar": "أليرجان (Allergan)",
+          "name_en": "Allergan",
+          "prices_egp": {
+            "areas_2": 4500,
+            "areas_3": 6500
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold-peel",
+      "name_ar": "التقشير البارد",
+      "name_en": "Cold peeling",
+      "source": "assets/original-price-posters/9.png",
+      "columns": [
+        "single"
+      ],
+      "notes_ar": [
+        "خصم 15% على منطقتين أو أي جلستين ليكِ ولصاحبتك حسب الإعلان."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "cold-peel-01",
+          "name_ar": "لايت أب (Light Up)",
+          "name_en": "Light Up",
+          "prices_egp": {
+            "single": 850
+          }
+        },
+        {
+          "id": "cold-peel-02",
+          "name_ar": "أسيليا (Aselia)",
+          "name_en": "Aselia",
+          "prices_egp": {
+            "single": 1100
+          }
+        },
+        {
+          "id": "cold-peel-03",
+          "name_ar": "ريميلن (Rimelan)",
+          "name_en": "Rimelan",
+          "prices_egp": {
+            "single": 1300
+          }
+        }
+      ]
+    },
+    {
+      "id": "dermapen",
+      "name_ar": "إشراقة البشرة – ديرمابن",
+      "name_en": "Dermapen",
+      "source": "assets/original-price-posters/10.png",
+      "columns": [
+        "single",
+        "package_3"
+      ],
+      "notes_ar": [
+        "تحدد الجلسة المناسبة وفقًا للحالة بعد فحص الطبيب المختص."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "dermapen-01",
+          "name_ar": "ديرمابن + ميزو تفتيح",
+          "name_en": "Dermapen + brightening mesotherapy",
+          "prices_egp": {
+            "single": 650,
+            "package_3": 1860
+          }
+        },
+        {
+          "id": "dermapen-02",
+          "name_ar": "ديرمابن + جروث فاكتور",
+          "name_en": "Dermapen + growth factor",
+          "prices_egp": {
+            "single": 1200,
+            "package_3": 3150
+          }
+        },
+        {
+          "id": "dermapen-03",
+          "name_ar": "ديرمابن + بلازما",
+          "name_en": "Dermapen + plasma",
+          "prices_egp": {
+            "single": 780,
+            "package_3": 2220
+          }
+        },
+        {
+          "id": "dermapen-04",
+          "name_ar": "ديرمابن + ميزو بوستر",
+          "name_en": "Dermapen + meso booster",
+          "prices_egp": {
+            "single": 950,
+            "package_3": 2640
+          }
+        },
+        {
+          "id": "dermapen-05",
+          "name_ar": "ديرمابن + ميزو بلازما",
+          "name_en": "Dermapen + meso plasma",
+          "prices_egp": {
+            "single": 1200,
+            "package_3": 3240
+          }
+        }
+      ]
+    },
+    {
+      "id": "stretch-marks",
+      "name_ar": "علامات التمدد",
+      "name_en": "Stretch marks",
+      "source": "assets/original-price-posters/12.png",
+      "columns": [
+        "single",
+        "package_4"
+      ],
+      "notes_ar": [
+        "تحدد نوع الجلسة بعد فحص طبيبة الجلدية المتخصصة."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "stretch-marks-01",
+          "name_ar": "كاربوكسي ثيرابي",
+          "name_en": "Carboxytherapy",
+          "prices_egp": {
+            "single": 600,
+            "package_4": 1920
+          }
+        },
+        {
+          "id": "stretch-marks-02",
+          "name_ar": "ديرمابن + ميزوثيرابي",
+          "name_en": "Dermapen + mesotherapy",
+          "prices_egp": {
+            "single": 900,
+            "package_4": 3000
+          }
+        }
+      ]
+    },
+    {
+      "id": "dark-circles",
+      "name_ar": "الهالات السوداء",
+      "name_en": "Dark circles",
+      "source": "assets/original-price-posters/13.png",
+      "columns": [
+        "single",
+        "package_5"
+      ],
+      "notes_ar": [
+        "تحديد نوع الجلسة بعد الفحص. ورد تكرار الجلسة كل أسبوعين وفق بروتوكول العلاج؛ لا يعرض كإرشاد عام."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "dark-circles-01",
+          "name_ar": "ميزوثيرابي",
+          "name_en": "Mesotherapy",
+          "prices_egp": {
+            "single": 450,
+            "package_5": 1750
+          }
+        },
+        {
+          "id": "dark-circles-02",
+          "name_ar": "إكسوزوم",
+          "name_en": "Exosomes",
+          "prices_egp": {
+            "single": 500,
+            "package_5": 2250
+          }
+        },
+        {
+          "id": "dark-circles-03",
+          "name_ar": "RRS",
+          "name_en": "RRS",
+          "prices_egp": {
+            "single": 1650,
+            "package_5": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "chin-meso",
+      "name_ar": "حقن ميزوثيرابي لنحت اللغد",
+      "name_en": "Chin contouring injections",
+      "source": "assets/original-price-posters/14.png",
+      "columns": [
+        "single"
+      ],
+      "notes_ar": [
+        "عنوان عمود النوع في التصميم مكتوب نوع التقشير بالخطأ؛ الخدمة حقن ميزوثيرابي."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "chin-meso-01",
+          "name_ar": "فيوجين",
+          "name_en": "Fusion (confirm brand spelling)",
+          "prices_egp": {
+            "single": 650
+          }
+        },
+        {
+          "id": "chin-meso-02",
+          "name_ar": "أكوالكس",
+          "name_en": "Aqualyx",
+          "prices_egp": {
+            "single": 900
+          }
+        }
+      ]
+    },
+    {
+      "id": "botox-uses",
+      "name_ar": "استخدامات البوتوكس المتعددة",
+      "name_en": "Other botulinum toxin services",
+      "source": "assets/original-price-posters/15.png",
+      "columns": [
+        "single"
+      ],
+      "notes_ar": [],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "botox-uses-01",
+          "name_ar": "ميزوبوتوكس",
+          "name_en": "Meso Botox",
+          "prices_egp": {
+            "single": 1500
+          }
+        },
+        {
+          "id": "botox-uses-02",
+          "name_ar": "بوتوكس الابتسامة اللثوية",
+          "name_en": "Gummy smile",
+          "prices_egp": {
+            "single": 1200
+          }
+        },
+        {
+          "id": "botox-uses-03",
+          "name_ar": "بوتوكس تعرق الأندر آرم",
+          "name_en": "Underarm hyperhidrosis",
+          "prices_egp": {
+            "single": 3600
+          }
+        },
+        {
+          "id": "botox-uses-04",
+          "name_ar": "بوتوكس تعرق اليدين",
+          "name_en": "Palmar hyperhidrosis",
+          "prices_egp": {
+            "single": 6000
+          }
+        }
+      ]
+    },
+    {
+      "id": "hifu-face",
+      "name_ar": "هايفو لشد البشرة",
+      "name_en": "Facial HIFU",
+      "source": "assets/original-price-posters/16.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "hifu-face-01",
+          "name_ar": "الوجه كامل",
+          "name_en": "Full face",
+          "prices_egp": {
+            "before": 2500,
+            "offer": 2000
+          }
+        },
+        {
+          "id": "hifu-face-02",
+          "name_ar": "الوجه + الرقبة",
+          "name_en": "Face + neck",
+          "prices_egp": {
+            "before": 3200,
+            "offer": 2500
+          }
+        },
+        {
+          "id": "hifu-face-03",
+          "name_ar": "اللغد فقط",
+          "name_en": "Chin only",
+          "prices_egp": {
+            "before": null,
+            "offer": 650
+          }
+        }
+      ]
+    },
+    {
+      "id": "threads",
+      "name_ar": "خيوط شد البشرة",
+      "name_en": "Thread lift",
+      "source": "assets/original-price-posters/17.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [
+        "يوجد خصم خاص على الـ4 خيوط فيما يليها: الصياغة غير واضحة، اطلب تأكيد الإدارة؛ لا تحسب خصمًا."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "threads-01",
+          "name_ar": "خيوط المانو",
+          "name_en": "Mono threads",
+          "prices_egp": {
+            "before": 900,
+            "offer": 760
+          }
+        },
+        {
+          "id": "threads-02",
+          "name_ar": "خيوط الشد",
+          "name_en": "Lifting threads",
+          "prices_egp": {
+            "before": 1800,
+            "offer": 1400
+          }
+        }
+      ]
+    },
+    {
+      "id": "q-switched",
+      "name_ar": "الليزر الكربوني",
+      "name_en": "Q-switched laser",
+      "source": "assets/original-price-posters/18.png",
+      "columns": [
+        "before",
+        "offer"
+      ],
+      "notes_ar": [],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "q-switched-01",
+          "name_ar": "ماسك الكربون",
+          "name_en": "Carbon mask",
+          "prices_egp": {
+            "before": 750,
+            "offer": 600
+          }
+        },
+        {
+          "id": "q-switched-02",
+          "name_ar": "نضارة وتوحيد لون البشرة",
+          "name_en": "Skin glow and tone evening",
+          "prices_egp": {
+            "before": 950,
+            "offer": 750
+          }
+        },
+        {
+          "id": "q-switched-03",
+          "name_ar": "إزالة تاتو الحواجب",
+          "name_en": "Eyebrow tattoo removal",
+          "prices_egp": {
+            "before": 750,
+            "offer": 600
+          }
+        },
+        {
+          "id": "q-switched-04",
+          "name_ar": "إزالة تاتو بالجسم",
+          "name_en": "Body tattoo removal",
+          "prices_egp": {
+            "before": null,
+            "offer": 350
+          },
+          "price_kind": "starting_at"
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name_ar": "التغذية العلاجية ونحت وتنسيق القوام",
+      "name_en": "Nutrition & body contouring",
+      "source": "assets/original-price-posters/19.png",
+      "columns": [
+        "single",
+        "package_4_plus_1"
+      ],
+      "notes_ar": [
+        "تحديد الجلسات حسب الحالة وما يناسب مع فحص InBody."
+      ],
+      "branch_id": null,
+      "approval_status": "pending_clinic_confirmation",
+      "items": [
+        {
+          "id": "body-01",
+          "name_ar": "كرايو – 1 هيد",
+          "name_en": "Cryo – 1 head",
+          "prices_egp": {
+            "single": 400,
+            "package_4_plus_1": 1500
+          },
+          "duration_minutes": 45
+        },
+        {
+          "id": "body-02",
+          "name_ar": "كرايو – 2 هيد",
+          "name_en": "Cryo – 2 heads",
+          "prices_egp": {
+            "single": 600,
+            "package_4_plus_1": 2500
+          },
+          "duration_minutes": 45
+        },
+        {
+          "id": "body-03",
+          "name_ar": "كافيتيشن",
+          "name_en": "Cavitation",
+          "prices_egp": {
+            "single": 380,
+            "package_4_plus_1": 1400
+          },
+          "duration_minutes": 30
+        },
+        {
+          "id": "body-04",
+          "name_ar": "RF",
+          "name_en": "RF",
+          "prices_egp": {
+            "single": 300,
+            "package_4_plus_1": 1350
+          },
+          "duration_minutes": 20
+        },
+        {
+          "id": "body-05",
+          "name_ar": "هايفو للجسم",
+          "name_en": "Body HIFU",
+          "prices_egp": {
+            "single": null,
+            "package_4_plus_1": null
+          },
+          "price_kind": "range",
+          "range_min_egp": 700,
+          "range_max_egp": 2000,
+          "duration_minutes": 40,
+          "duration_note_ar": "حسب المنطقة"
+        }
+      ]
+    }
+  ]
+}

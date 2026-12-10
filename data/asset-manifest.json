@@ -1,0 +1,248 @@
+{
+  "local_assets": [
+    {
+      "path": "assets/original-price-posters/3.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/4.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/5.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/6.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/7.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/8.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/9.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/10.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/11.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/12.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/13.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/14.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/15.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/16.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/17.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/18.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/original-price-posters/19.png",
+      "kind": "source_poster",
+      "use": "audit only; do not use as website price tables"
+    },
+    {
+      "path": "assets/devices/cavitation.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/cryo.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/element.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/hifu-body.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/q-switched.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/quanta-duetto.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/devices/rf.webp",
+      "kind": "poster_crop",
+      "use": "equipment reference/thumbnail only; not verified official photo; request original high-res"
+    },
+    {
+      "path": "assets/ai/aesthetic-care.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/ai/body-contouring.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/ai/hair-care.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/ai/hero-desktop.webp",
+      "kind": "AI_generated_illustration",
+      "use": "production candidate hero; use AI-generated illustration disclosure; do not imply real premises"
+    },
+    {
+      "path": "assets/ai/hero-mobile.webp",
+      "kind": "AI_generated_illustration",
+      "use": "production candidate hero; use AI-generated illustration disclosure; do not imply real premises"
+    },
+    {
+      "path": "assets/ai/reception-concept.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/ai/skin-care.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/ai/treatment-room-concept.webp",
+      "kind": "AI_generated_illustration",
+      "use": "hero/editorial illustration only; never portray as real clinic, clinician, patient or outcome; small service crops are placeholders"
+    },
+    {
+      "path": "assets/brand/logo-provisional-transparent.png",
+      "kind": "brand_reference",
+      "use": "provisional extraction from poster; replace with official logo before release"
+    },
+    {
+      "path": "assets/brand/logo-reference.png",
+      "kind": "brand_reference",
+      "use": "provisional extraction from poster; replace with official logo before release"
+    },
+    {
+      "path": "assets/design-references/initial-desktop-mobile.png",
+      "kind": "design_mockup",
+      "use": "visual direction only; text, doctor names, numbers, reviews and logos in mockups are not data sources"
+    },
+    {
+      "path": "assets/design-references/liquid-glass-concept.png",
+      "kind": "design_mockup",
+      "use": "visual direction only; text, doctor names, numbers, reviews and logos in mockups are not data sources"
+    }
+  ],
+  "remote_assets": [
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/nadara-logo.6deb8ca6.png",
+      "kind": "official_logo_candidate",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/nadara-sign.dd4b785d.jpg",
+      "kind": "clinic_sign",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/reception-decor.02520fd7.jpg",
+      "kind": "anniversary_reception",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/team-caricature-wall.530162cf.jpg",
+      "kind": "team_art",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/biomedica-gifts.46577548.jpg",
+      "kind": "biomedica_gifts",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/biomedica-balloons.2f9c3431.jpg",
+      "kind": "biomedica_balloons",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/eramed-gift-bags.1c762bfb.jpg",
+      "kind": "eramed_gifts",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/gift-bags-bb.2302ca06.jpg",
+      "kind": "gift_bags",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    },
+    {
+      "url": "https://nadara-12-years.vercel.app/_next/static/media/nadara-sign-cefix.b7048889.jpg",
+      "kind": "cefix",
+      "status": "discovered_link_not_downloaded",
+      "instructions": "Verify response and rights; prefer original anniversary repository; copy to local public folder after verification."
+    }
+  ],
+  "missing": [
+    "official high resolution vector logo",
+    "approved doctor photos and biographies",
+    "verified actual premises photos and permission",
+    "authorized partner logos",
+    "original high-res device photos including CO2 fractional and InBody",
+    "high-res separate service photos"
+  ]
+}

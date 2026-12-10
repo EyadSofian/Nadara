@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://nadara-12-years.vercel.app/",
+    "type": "user-provided anniversary website",
+    "access": "text read successfully; images links discovered but binary access failed",
+    "supports": [
+      "specialties",
+      "branches",
+      "partners",
+      "events",
+      "two testimonial summaries",
+      "anniversary"
+    ]
+  },
+  {
+    "url": "https://www.facebook.com/NadaraClinics?locale=ar_AR",
+    "type": "user-provided Facebook",
+    "access": "direct access failed",
+    "supports": []
+  },
+  {
+    "url": "https://www.findglocal.com/EG/Mansoura/107765745062807/Nadara-clinics-%D9%85%D8%B1%D9%83%D8%B2-%D9%88-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%86%D8%B6%D8%A7%D8%B1%D8%A9",
+    "type": "third-party repost directory",
+    "access": "text read",
+    "supports": [
+      "branch addresses and phone numbers",
+      "public service information"
+    ]
+  },
+  {
+    "url": "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser",
+    "type": "medical directory",
+    "access": "search result",
+    "supports": [
+      "services"
+    ]
+  },
+  {
+    "type": "user supplied original posters",
+    "path": "assets/original-price-posters/",
+    "supports": [
+      "74 price rows",
+      "17 price groups",
+      "device names",
+      "promotional terms"
+    ]
+  }
+]

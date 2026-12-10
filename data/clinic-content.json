@@ -1,0 +1,363 @@
+{
+  "brand": {
+    "name_ar": "نضارة كلينك",
+    "name_en": "Nadara Clinic",
+    "tagline": "Enjoy the Experience",
+    "city_ar": "المنصورة",
+    "city_en": "Mansoura",
+    "anniversary": {
+      "years": 12,
+      "as_of": "2026-10",
+      "founding_year_inferred": 2014,
+      "founding_year_verified": false
+    },
+    "social": {
+      "facebook": "https://www.facebook.com/NadaraClinics?locale=ar_AR",
+      "instagram": "https://www.instagram.com/nadara_clinics_mansoura",
+      "anniversary": "https://nadara-12-years.vercel.app/"
+    }
+  },
+  "hero": {
+    "headline_ar": "جمالك الطبيعي، بعناية طبية متخصصة.",
+    "headline_en": "Your natural beauty. Our medical expertise.",
+    "body_ar": "اكتشفي خدمات الجلدية والتجميل والليزر والتغذية العلاجية في نضارة كلينك بالمنصورة.",
+    "body_en": "Explore dermatology, aesthetics, laser and clinical nutrition care at Nadara Clinic in Mansoura.",
+    "cta_ar": "احجزي استشارتك",
+    "cta_en": "Request a consultation",
+    "secondary_ar": "اكتشفي خدماتنا",
+    "secondary_en": "Explore our services"
+  },
+  "about": {
+    "ar": "نضارة كلينك مركز وعيادات في المنصورة يجمع بين الجلدية والليزر والتجميل والعناية بالشعر والتغذية العلاجية وجراحة التجميل. تبدأ رحلتك بالتقييم وفهم احتياجاتك، ثم مناقشة خيارات العناية المناسبة لحالتك.",
+    "en": "Nadara Clinic in Mansoura brings together dermatology, laser, aesthetics, hair care, clinical nutrition and plastic surgery. Your visit begins with an assessment and a discussion of care options suited to your needs.",
+    "source_urls": [
+      "https://nadara-12-years.vercel.app/",
+      "https://www.findglocal.com/EG/Mansoura/107765745062807/Nadara-clinics-%D9%85%D8%B1%D9%83%D8%B2-%D9%88-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%86%D8%B6%D8%A7%D8%B1%D8%A9"
+    ]
+  },
+  "branches": [
+    {
+      "id": "mashaya",
+      "ar": "فرع المشاية",
+      "en": "El Mashaya branch",
+      "address_ar": "المنصورة، المشاية السفلية، أمام بوابة نادي النيل مباشرة، الدور الثاني",
+      "address_en": "Lower El Mashaya, opposite Nile Club gate, second floor, Mansoura, Egypt",
+      "mobile": "01022564555",
+      "landline": "0502224004",
+      "tel": "+201022564555",
+      "landline_tel": "+20502224004",
+      "whatsapp_candidate": "https://wa.me/201022564555",
+      "maps_search": "https://www.google.com/maps/search/?api=1&query=Nadara+Clinic+El+Mashaya+Mansoura+Egypt",
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.findglocal.com/EG/Mansoura/107765745062807/Nadara-clinics-%D9%85%D8%B1%D9%83%D8%B2-%D9%88-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%86%D8%B6%D8%A7%D8%B1%D8%A9"
+      ],
+      "hours": null,
+      "whatsapp_verified": false,
+      "coordinates": null,
+      "status": "publicly_listed_confirm_before_launch"
+    },
+    {
+      "id": "station",
+      "ar": "فرع المحطة",
+      "en": "El Mahatta branch",
+      "address_ar": "المنصورة، ميدان المحطة، فوق صيدلية الطرشوبي، الدور 12",
+      "address_en": "El Mahatta Square, above El Tarshouby Pharmacy, 12th floor, Mansoura, Egypt",
+      "mobile": "01101288282",
+      "landline": "0502311808",
+      "tel": "+201101288282",
+      "landline_tel": "+20502311808",
+      "whatsapp_candidate": "https://wa.me/201101288282",
+      "maps_search": "https://www.google.com/maps/search/?api=1&query=Nadara+Clinic+El+Mahatta+Mansoura+Egypt",
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.findglocal.com/EG/Mansoura/107765745062807/Nadara-clinics-%D9%85%D8%B1%D9%83%D8%B2-%D9%88-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%86%D8%B6%D8%A7%D8%B1%D8%A9"
+      ],
+      "hours": null,
+      "whatsapp_verified": false,
+      "coordinates": null,
+      "status": "publicly_listed_confirm_before_launch"
+    }
+  ],
+  "specialties": [
+    {
+      "id": "dermatology",
+      "name_ar": "الجلدية العلاجية",
+      "name_en": "Medical dermatology",
+      "description_ar": "تقييم مشكلات البشرة مثل حب الشباب والتصبغات وتحديد خطة العناية المناسبة.",
+      "description_en": "Evaluation of skin concerns such as acne and pigmentation, with a personalized care plan.",
+      "price_group_ids": [],
+      "keywords": [
+        "حب الشباب",
+        "التصبغات",
+        "توحيد اللون"
+      ],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "laser",
+      "name_ar": "الليزر وإزالة الشعر",
+      "name_en": "Laser hair removal",
+      "description_ar": "جلسات إزالة الشعر بالليزر وباقات النبضات والمناطق.",
+      "description_en": "Laser hair removal sessions with pulse and treatment-area packages.",
+      "price_group_ids": [
+        "laser-pulses",
+        "laser-packages"
+      ],
+      "keywords": [
+        "Quanta Duetto",
+        "Element"
+      ],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "aesthetics",
+      "name_ar": "التجميل غير الجراحي",
+      "name_en": "Medical aesthetics",
+      "description_ar": "استشارات الفيلر والبوتوكس والهايفو والخيوط وإجراءات نحت اللغد وفق التقييم الطبي.",
+      "description_en": "Consultations for fillers, botulinum toxin, HIFU, threads and chin contouring.",
+      "price_group_ids": [
+        "filler",
+        "botox",
+        "botox-uses",
+        "hifu-face",
+        "threads",
+        "chin-meso"
+      ],
+      "keywords": [],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "skin",
+      "name_ar": "العناية وتجديد البشرة",
+      "name_en": "Skin rejuvenation",
+      "description_ar": "خيارات للعناية بالبشرة وتجديدها، تُحدد بعد التقييم.",
+      "description_en": "Skin care and rejuvenation options selected after an assessment.",
+      "price_group_ids": [
+        "fractional",
+        "skin-booster",
+        "cold-peel",
+        "dermapen",
+        "dark-circles",
+        "q-switched"
+      ],
+      "keywords": [],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "hair",
+      "name_ar": "العناية بالشعر",
+      "name_en": "Hair care",
+      "description_ar": "تقييم أسباب تساقط الشعر ومناقشة الجلسات المناسبة.",
+      "description_en": "Assessment of hair loss and discussion of appropriate care options.",
+      "price_group_ids": [
+        "hair"
+      ],
+      "keywords": [],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "name_ar": "التغذية العلاجية وتنسيق القوام",
+      "name_en": "Clinical nutrition & body contouring",
+      "description_ar": "برامج تغذية حسب الحالة وخيارات تنسيق القوام وفحص InBody.",
+      "description_en": "Individual nutrition programs, body contouring options and InBody assessment.",
+      "price_group_ids": [
+        "body",
+        "stretch-marks"
+      ],
+      "keywords": [],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    },
+    {
+      "id": "plastic-surgery",
+      "name_ar": "جراحة التجميل",
+      "name_en": "Plastic surgery",
+      "description_ar": "تخصص مذكور ضمن خدمات المركز؛ تواصل للاستفسار عن الإجراءات والأطباء المتاحين.",
+      "description_en": "Listed as a clinic specialty; contact the clinic for available procedures and clinicians.",
+      "price_group_ids": [],
+      "keywords": [],
+      "source_urls": [
+        "https://nadara-12-years.vercel.app/",
+        "https://www.dalilimedical.com/en/doctor-19222/Nadara-Clinic-for-Dermatology-Cosmetic-and-Laser"
+      ]
+    }
+  ],
+  "partners": [
+    {
+      "id": "biomedica",
+      "name": "Biomedica",
+      "date_ar": "12 أكتوبر 2026",
+      "date_en": "12 October 2026",
+      "description_ar": "المشاركة في احتفال عيد الميلاد الـ12 وهدايا CEFIX.",
+      "description_en": "Anniversary celebration and CEFIX gifts.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "inizio",
+      "name": "Inizio Group",
+      "date_ar": "13 أكتوبر 2026",
+      "date_en": "13 October 2026",
+      "description_ar": "يوم صحي وعروض وهدايا للحضور.",
+      "description_en": "Healthy Day activities and gifts.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity Clinic Pharma",
+      "date_ar": "15 أكتوبر 2026",
+      "date_en": "15 October 2026",
+      "description_ar": "إيفنت نضارة وعينات وهدايا، بمشاركة Fusion.",
+      "description_en": "Nadara event, samples and gifts, with Fusion participating.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "eramed",
+      "name": "Era.Med Pharma",
+      "date_ar": "Healthy Day",
+      "date_en": "Healthy Day",
+      "description_ar": "مشاركة في يوم صحي وهدايا للبشرة والشعر.",
+      "description_en": "Healthy Day and skin and hair gifts.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "beauty-beyond",
+      "name": "Beauty & Beyond International",
+      "date_ar": null,
+      "date_en": null,
+      "description_ar": "المشاركة في احتفالات نضارة.",
+      "description_en": "Participation in Nadara celebrations.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "vaxil",
+      "name": "Vaxil",
+      "date_ar": null,
+      "date_en": null,
+      "description_ar": "المشاركة في محطات وفعاليات من رحلة نضارة.",
+      "description_en": "Participation in Nadara activities.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    },
+    {
+      "id": "parkville",
+      "name": "Parkville Pharmaceuticals",
+      "date_ar": null,
+      "date_en": null,
+      "description_ar": "المساهمة بهدايا من المنتجات للعملاء.",
+      "description_en": "Contribution of product gifts for customers.",
+      "relationship": "documented_anniversary_participation",
+      "logo": null,
+      "logo_permission_confirmed": false,
+      "source_url": "https://nadara-12-years.vercel.app/"
+    }
+  ],
+  "additional_participant": {
+    "name": "Fusion",
+    "context_ar": "مشاركة في فعالية Infinity بتاريخ 15 أكتوبر 2026",
+    "context_en": "Participation in the Infinity event on 15 October 2026",
+    "source_url": "https://nadara-12-years.vercel.app/"
+  },
+  "special_appreciation": {
+    "name_ar": "د. أسماء عبد المولى",
+    "name_en": "Dr. Asmaa Abdel Mawla (transliteration to confirm)",
+    "context_ar": "تقدير خاص لمساهمتها في فعاليات نضارة",
+    "context_en": "Special appreciation for her contribution to Nadara events",
+    "is_clinic_doctor_verified": false,
+    "source_url": "https://nadara-12-years.vercel.app/"
+  },
+  "doctors": [],
+  "doctor_candidates": [
+    {
+      "name_ar": "د. آية عبده",
+      "verification": "unverified in current review; do not publish until clinic supplies roster",
+      "name_en": null,
+      "credentials": null,
+      "photo": null,
+      "schedule": null
+    }
+  ],
+  "testimonials": [
+    {
+      "attribution_ar": "نورا ع.",
+      "source_url": "https://nadara-12-years.vercel.app/",
+      "source_label": "توصية على فيسبوك كما نقلتها صفحة الاحتفال",
+      "summary_ar": "أشادت بمهارة الأطباء والاحترام في التعامل.",
+      "summary_en": "Praised the doctors and respectful service.",
+      "display_approved": false
+    },
+    {
+      "attribution_ar": "هند و.",
+      "source_url": "https://nadara-12-years.vercel.app/",
+      "source_label": "توصية على فيسبوك كما نقلتها صفحة الاحتفال",
+      "summary_ar": "أوصت بالمركز وأشادت بالخدمة.",
+      "summary_en": "Recommended the clinic and praised the service.",
+      "display_approved": false
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-10-12",
+      "ar": "احتفال عيد الميلاد الـ12 بالتعاون مع Biomedica",
+      "en": "12th anniversary event with Biomedica"
+    },
+    {
+      "date": "2026-10-13",
+      "ar": "يوم صحي مع Inizio Group",
+      "en": "Healthy Day with Inizio Group"
+    },
+    {
+      "date": "2026-10-15",
+      "ar": "فعالية Infinity بمشاركة Fusion",
+      "en": "Infinity event with Fusion"
+    },
+    {
+      "date": "2026-10",
+      "ar": "حملة 12 هدية لـ12 فائزًا",
+      "en": "12 gifts for 12 winners"
+    }
+  ],
+  "medical_disclaimer": {
+    "ar": "المحتوى للتعريف بالخدمات وليس تشخيصًا أو توصية طبية. تختلف النتائج من شخص لآخر ويحدد الطبيب مدى ملاءمة الإجراء بعد الفحص.",
+    "en": "This information describes services and is not medical diagnosis or advice. Results vary; suitability is determined by a clinician after assessment."
+  },
+  "price_notice": {
+    "ar": "الأسعار من المواد الإعلانية المرسلة، وتحتاج تأكيد المركز قبل الحجز.",
+    "en": "Prices are from supplied promotional materials and require confirmation before booking."
+  }
+}
