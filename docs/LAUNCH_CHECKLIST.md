@@ -15,7 +15,7 @@ Never deploy over `https://nadara-12-years.vercel.app/`. That URL is the anniver
 - [ ] **Doctor roster.** Supply verified names, titles, credentials, specialties, branches and approved photos. Today the doctors page shows an empty state. Candidate names found online (for example in `doctor_candidates`) are **unverified** and not published.
 - [ ] **Opening hours** for each branch. Not shown today; the site says "please contact the branch".
 - [ ] **Map pins and coordinates.** Not shown today; the "Open in maps" link searches the published address.
-- [ ] **WhatsApp.** Confirm that both branch mobile numbers are active on WhatsApp. If not, set `NEXT_PUBLIC_WHATSAPP_BRANCHES` to the confirmed branch ids, or to an empty string.
+- [ ] **WhatsApp number.** Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to the number on the clinic's Facebook page. Until then the site uses the El Mashaya mobile (01022564555).
 - [ ] **Official vector logo** (SVG or PDF). It replaces the raster logo taken from the anniversary site.
 - [ ] **Photo permissions.** Confirm reuse of the 8 anniversary photos. Supply real premises and device photos (original high-res, including CO2 fractional and InBody).
 - [ ] **Partner logos.** Get written permission from each partner before showing its logo. Names stay text-only until then.
@@ -31,4 +31,4 @@ Never deploy over `https://nadara-12-years.vercel.app/`. That URL is the anniver
 - [ ] Run `npm run validate` on the release commit.
 - [ ] Check `/robots.txt`, `/sitemap.xml`, the canonical and hreflang tags, and the JSON-LD (use the Rich Results Test).
 - [ ] Submit the sitemap in Google Search Console.
-- [ ] Test on a real phone in both languages: menus, the price filters, the booking hand-off (call and WhatsApp), and the language switch.
+- [ ] Test on a real phone in both languages: menus, the price filters, the WhatsApp buttons, and the language switch.

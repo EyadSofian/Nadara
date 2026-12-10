@@ -1,12 +1,10 @@
 import content from "../../../data/clinic-content.json";
-import { siteConfig } from "../site-config";
 import type { Branch, ClinicEvent, Doctor, Partner, PartnerCategory, Specialty } from "./types";
 
 export const CLINIC = content;
 
 export function getBranches(): Branch[] {
   return content.branches.map((b) => {
-    const verified = b.whatsapp_verified || siteConfig.whatsappEnabledBranches.includes(b.id);
     return {
       id: b.id,
       nameAr: b.ar,
@@ -17,8 +15,6 @@ export function getBranches(): Branch[] {
       landline: b.landline,
       tel: b.tel,
       landlineTel: b.landline_tel,
-      whatsappUrl: verified ? b.whatsapp_candidate : null,
-      whatsappVerified: b.whatsapp_verified,
       mapsSearchUrl: b.maps_search,
       hoursAr: b.hours,
       hoursEn: b.hours,

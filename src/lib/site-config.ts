@@ -10,13 +10,10 @@ export const siteConfig = {
   isPreview: stage === "preview",
   siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000").replace(/\/$/, ""),
   /**
-   * Branch WhatsApp numbers are listed publicly but WhatsApp activation is not yet
-   * confirmed by the clinic. Comma-separated branch ids enable click-to-chat.
-   * Default: both branches enabled for the preview; set to "" to hide.
+   * The clinic's WhatsApp number in international format, digits only. Every
+   * "contact / book" button opens a chat with it. Default: the El Mashaya mobile
+   * listed publicly; replace with the number on the clinic's Facebook page.
    */
-  whatsappEnabledBranches: (process.env.NEXT_PUBLIC_WHATSAPP_BRANCHES ?? "mashaya,station")
-    .split(",")
-    .map((s) => s.trim())
-    .filter(Boolean),
+  whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "201022564555").replace(/\D/g, ""),
   gaId: process.env.NEXT_PUBLIC_GA_ID || null,
 } as const;

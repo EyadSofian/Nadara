@@ -1,7 +1,8 @@
-import { CalendarHeart, Info } from "lucide-react";
+import { Info } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { PageHeader } from "@/components/page-header";
-import { ButtonLink, Container, Section } from "@/components/ui/primitives";
+import { Container, Section, WhatsAppButton } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { OffersExplorer } from "@/components/offers/offers-explorer";
 import { getBranches, getSpecialties } from "@/lib/data/clinic";
 import { getPriceGroups } from "@/lib/data/prices";
@@ -37,10 +38,9 @@ export default async function OffersPage() {
         <Container>
           <OffersExplorer groups={groups} branches={getBranches()} tabs={tabs} />
           <div className="mt-10 flex justify-center">
-            <ButtonLink href="/booking" size="lg">
-              <CalendarHeart className="size-5" aria-hidden="true" />
+            <WhatsAppButton href={whatsappHref(ar ? "ar" : "en", ar ? "الأسعار والعروض" : "prices and offers")} size="lg">
               {t("bookCta")}
-            </ButtonLink>
+            </WhatsAppButton>
           </div>
         </Container>
       </Section>

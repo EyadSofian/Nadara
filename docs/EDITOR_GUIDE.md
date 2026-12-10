@@ -16,7 +16,7 @@ Arabic is the primary language. Every visible string has an Arabic and an Englis
 | Prices (17 groups / 74 rows) | `data/prices.json` (canonical). Keep `data/prices.csv` in sync: a test compares them. |
 | Price notes shown to visitors, English item names | `src/lib/data/price-annotations.ts` |
 | Specialties, branches, partners, events, doctors, testimonials | `data/clinic-content.json` |
-| Interface copy (headings, buttons, FAQ, booking text) | `messages/ar.json` and `messages/en.json`. Both must have the same keys; a test enforces this. |
+| Interface copy (headings, buttons, FAQ) | `messages/ar.json` and `messages/en.json`. Both must have the same keys; a test enforces this. |
 | Technology / devices | `src/content/technology.ts` |
 | Concern finder on the home page | `src/content/concerns.ts` |
 | Anniversary photo captions | `src/content/gallery.ts` |
@@ -76,7 +76,7 @@ This version shows no testimonials. The two summaries in `data/clinic-content.js
 
 ## Branches and WhatsApp
 
-Branch addresses and phone numbers are in `data/clinic-content.json` → `branches`. WhatsApp links appear only for branches with `whatsapp_verified: true` or branches listed in `NEXT_PUBLIC_WHATSAPP_BRANCHES`. Opening hours and map coordinates are intentionally absent until the clinic confirms them. Do not add them from third-party directories.
+Branch addresses and phone numbers are in `data/clinic-content.json` → `branches`. All WhatsApp buttons go to one number, set in `NEXT_PUBLIC_WHATSAPP_NUMBER` (Vercel → Settings → Environment Variables, then redeploy). The opening message is in `src/lib/whatsapp.ts`. Opening hours and map coordinates are intentionally absent until the clinic confirms them. Do not add them from third-party directories.
 
 ## Partners
 

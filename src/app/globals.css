@@ -10,13 +10,13 @@
   --color-pink: #e90069; /* signature accent: decorative / large text only */
   --color-pink-600: #c2005a; /* AA-compliant fill for white text (5.8:1) */
   --color-champagne: #e8c6a7;
-  --color-champagne-200: #f4e3d3;
-  --color-ivory: #faf5f2;
-  --color-blush: #f7ebef;
-  --color-blush-200: #efd9e2;
+  --color-champagne-200: #f8e9f0;
+  --color-ivory: #fdf9fb;
+  --color-blush: #fbf1f5;
+  --color-blush-200: #f4e2ea;
   --color-ink: #2d1826;
   --color-muted: #6c5362;
-  --color-line: #ead9e0;
+  --color-line: #f0e4ea;
 
   --font-sans: var(--font-latin), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
   --font-arabic-stack: var(--font-arabic), var(--font-arabic-latin), ui-sans-serif, system-ui, sans-serif;
@@ -25,8 +25,8 @@
   --radius-panel: 1.75rem;
   --radius-hero: 2rem;
 
-  --shadow-soft: 0 12px 40px rgba(83, 18, 63, 0.1);
-  --shadow-lift: 0 18px 50px rgba(83, 18, 63, 0.16);
+  --shadow-soft: 0 8px 30px rgba(83, 18, 63, 0.06);
+  --shadow-lift: 0 14px 40px rgba(83, 18, 63, 0.1);
   --shadow-hair: 0 1px 0 rgba(83, 18, 63, 0.06);
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
@@ -35,9 +35,9 @@
 }
 
 :root {
-  --glass-fill: rgba(255, 255, 255, 0.72);
-  --glass-border: rgba(255, 255, 255, 0.72);
-  --glass-blur: 18px;
+  --glass-fill: rgba(255, 255, 255, 0.86);
+  --glass-border: rgba(240, 228, 234, 0.9);
+  --glass-blur: 12px;
   --header-h: 4.5rem;
   color-scheme: light;
 }
@@ -55,7 +55,7 @@ html {
 }
 
 body {
-  background: var(--color-ivory);
+  background: #fff;
   color: var(--color-ink);
   font-family: var(--font-sans);
   line-height: 1.6;
@@ -94,14 +94,14 @@ html[lang="en"] :is(h1, h2) {
   background: var(--glass-fill);
   border: 1px solid var(--glass-border);
   box-shadow: var(--shadow-soft);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.4);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.4);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.1);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.1);
 }
 .glass-strong {
-  background: rgba(255, 255, 255, 0.86);
-  border: 1px solid rgba(255, 255, 255, 0.9);
-  -webkit-backdrop-filter: blur(22px) saturate(1.5);
-  backdrop-filter: blur(22px) saturate(1.5);
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(240, 228, 234, 0.9);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  backdrop-filter: blur(14px) saturate(1.1);
 }
 .glass-dark {
   background: rgba(58, 12, 44, 0.78);
@@ -130,7 +130,7 @@ html[lang="en"] :is(h1, h2) {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.75) 0%, rgba(255, 255, 255, 0) 38%);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0) 30%);
   pointer-events: none;
   z-index: -1;
 }
@@ -138,16 +138,14 @@ html[lang="en"] :is(h1, h2) {
 /* Liquid ambient background — static gradients, no continuous motion */
 .liquid-bg {
   background:
-    radial-gradient(60rem 30rem at 100% -10%, rgba(233, 0, 105, 0.08), transparent 60%),
-    radial-gradient(50rem 28rem at -10% 20%, rgba(232, 198, 167, 0.28), transparent 60%),
-    radial-gradient(40rem 26rem at 60% 110%, rgba(120, 24, 83, 0.08), transparent 60%),
-    var(--color-ivory);
+    radial-gradient(70rem 32rem at 100% -20%, rgba(233, 0, 105, 0.05), transparent 65%),
+    radial-gradient(60rem 30rem at 0% 0%, rgba(120, 24, 83, 0.03), transparent 65%),
+    linear-gradient(180deg, #fff 0%, var(--color-ivory) 100%);
 }
 .plum-bg {
   background:
-    radial-gradient(40rem 22rem at 85% 0%, rgba(233, 0, 105, 0.28), transparent 60%),
-    radial-gradient(36rem 24rem at 0% 100%, rgba(232, 198, 167, 0.18), transparent 60%),
-    linear-gradient(160deg, #5e1548 0%, #3a0c2c 100%);
+    radial-gradient(50rem 26rem at 90% 0%, rgba(233, 0, 105, 0.16), transparent 65%),
+    linear-gradient(180deg, #5a1445 0%, #45102f 100%);
 }
 
 /* Eyebrow label */
@@ -170,7 +168,7 @@ html[lang="ar"] .eyebrow {
   inline-size: 1.75rem;
   block-size: 2px;
   border-radius: 2px;
-  background: linear-gradient(90deg, var(--color-pink), var(--color-champagne));
+  background: linear-gradient(90deg, var(--color-pink), rgba(233, 0, 105, 0.25));
 }
 
 /* Shimmer on hover for primary CTAs (hover only, never constant) */

@@ -1,45 +1,21 @@
 import { describe, expect, it } from "vitest";
-import { buildWhatsAppText, dateBounds, validateRequest, whatsAppHref } from "@/lib/booking";
+import { whatsappHref } from "@/lib/whatsapp";
 import { filterGroups } from "@/lib/data/filter";
 import { getPriceGroups } from "@/lib/data/prices";
 import { itemEntryPrice } from "@/lib/data/price-math";
 import { formatEgp } from "@/lib/format";
 
-const branches = ["mashaya", "station"];
-const services = ["laser", "filler"];
-const now = new Date("2026-12-10T10:00:00Z");
-
-describe("consultation request validation", () => {
-  it("requires a known branch", () => {
-    expect(validateRequest({}, branches, services, now)).toEqual({ ok: false, errors: { branch: true } });
-    expect(validateRequest({ branch: "cairo" }, branches, services, now).ok).toBe(false);
+describe("WhatsApp contact link", () => {
+  it("opens a chat with the clinic number and a short greeting", () => {
+    const href = whatsappHref("en", "Laser & hair removal", "201000000000");
+    expect(href.startsWith("https://wa.me/201000000000?text=")).toBe(true);
+    expect(decodeURIComponent(href.split("text=")[1])).toBe("Hi Nadara, I'd like to ask about Laser & hair removal");
   });
-
-  it("accepts minimal valid input with defaults", () => {
-    const r = validateRequest({ branch: "station", service: "", date: "" }, branches, services, now);
-    expect(r).toEqual({ ok: true, value: { branch: "station", service: undefined, date: undefined, time: "any" } });
+  it("writes the Arabic greeting and falls back to a general question", () => {
+    expect(decodeURIComponent(whatsappHref("ar", undefined, "201000000000").split("text=")[1])).toBe("أهلًا نضارة، عايزة أستفسر عن خدماتكم");
   });
-
-  it("rejects unknown services and out-of-range dates", () => {
-    const r = validateRequest({ branch: "station", service: "botox-xyz", date: "2026-12-01" }, branches, services, now);
-    expect(r).toEqual({ ok: false, errors: { service: true, date: true } });
-    const { max } = dateBounds(now);
-    expect(validateRequest({ branch: "station", date: max }, branches, services, now).ok).toBe(true);
-    expect(validateRequest({ branch: "station", date: "2027-06-01" }, branches, services, now).ok).toBe(false);
-  });
-
-  it("coerces unknown time windows to any", () => {
-    const r = validateRequest({ branch: "mashaya", time: "midnight" }, branches, services, now);
-    expect(r.ok && r.value.time).toBe("any");
-  });
-});
-
-describe("WhatsApp hand-off", () => {
-  it("contains only service, branch and preferred time — no personal data", () => {
-    const text = buildWhatsAppText({ locale: "en", branchName: "El Mahatta branch", serviceName: "Filler", dateLabel: "12 December 2026", timeLabel: "Morning" });
-    expect(text).toBe("Hello Nadara Clinic, I would like to request a consultation.\nService: Filler\nBranch: El Mahatta branch\nPreferred time (not confirmed): 12 December 2026 – Morning");
-    const href = whatsAppHref("https://wa.me/201101288282", text);
-    expect(href.startsWith("https://wa.me/201101288282?text=")).toBe(true);
+  it("uses a digits-only default number", () => {
+    expect(whatsappHref("ar")).toMatch(/^https:\/\/wa\.me\/\d{11,15}\?text=/);
   });
 });
 

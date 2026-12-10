@@ -6,9 +6,9 @@ Run on 2026-12-10 in a Linux container: Node 22, Chromium 1243 (Playwright 1.63)
 | --- | --- | --- |
 | Lint | `npm run lint` | 0 problems |
 | Types | `npm run typecheck` | 0 errors (strict) |
-| Unit and data | `npm test` | **34 / 34 passed** |
+| Unit and data | `npm test` | **33 / 33 passed** |
 | Production build | `npm run build` | 48 static pages, plus `robots.txt`, `sitemap.xml` and icons |
-| Smoke (E2E) | `npm run test:e2e` | **117 passed, 3 skipped by design** (mobile-only and keyboard-only tests), 0 failed |
+| Smoke (E2E) | `npm run test:e2e` | **111 passed, 3 skipped by design** (mobile-only and keyboard-only tests), 0 failed |
 
 ## What the unit tests cover (`tests/unit`)
 
@@ -25,10 +25,7 @@ Run on 2026-12-10 in a Linux container: Node 22, Chromium 1243 (Playwright 1.63)
   - no published doctors or testimonials;
   - every referenced image exists;
   - the Arabic and English message files have identical keys.
-- **Booking:**
-  - validation: branch required; date between today and +60 days (Cairo time);
-  - the WhatsApp text contains only service, branch and preferred time;
-  - `wa.me` link encoding.
+- **WhatsApp link:** opens `wa.me/<clinic number>` with a short greeting naming the service, in both languages; the default number is digits only.
 - **Prices:** EGP formatting in both locales; filters (tab, Arabic search ignoring diacritics, unit type, branch, max price).
 
 ## What the smoke tests cover (`tests/e2e/smoke.spec.ts`)
@@ -47,11 +44,13 @@ Viewports: mobile 390×844 (touch), tablet 768×1024, desktop 1440×900.
   - an empty search shows the empty state; reset works;
   - Arabic search works.
 - **Partners:** the anniversary filter shows 7 partners; the marquee pause button toggles.
-- **Booking:** submitting with no branch shows the error summary. A valid submission shows the hand-off panel with a `tel:` link and a `https://wa.me/<number>?text=` link. No query string is added to the page URL, so no personal data goes into URLs.
+- **Contact:** every contact button is a `https://wa.me/<number>?text=` link opening in a new tab; the service page message names the service; `/booking` no longer exists (404).
 - **Mobile menu:** opens and closes with Escape.
 - **Reduced motion:** no content is left hidden by reveal animations.
 
 ## Lighthouse 12 (actual scores)
+
+These scores were measured before the lighter palette and the WhatsApp-only contact change; rerun after the next deploy.
 
 These runs used a production-stage build served locally. Mobile is Lighthouse's default emulation (Moto G Power, simulated slow 4G, 4× CPU throttle); desktop uses `--preset=desktop`.
 
@@ -65,8 +64,6 @@ These runs used a production-stage build served locally. Mobile is Lighthouse's 
 | `/ar/offers` | desktop | 100 | 100 | 100 | 100 | 0.7 s | 0 | 6 ms |
 | `/en/partners` | mobile | 89 | 100 | 100 | 100 | 3.7 s | 0 | 124 ms |
 | `/en/partners` | desktop | 100 | 100 | 100 | 100 | 0.7 s | 0 | 14 ms |
-| `/en/booking` | mobile | 91 | 100 | 100 | 100 | 3.1 s | 0 | 165 ms |
-| `/en/booking` | desktop | 100 | 100 | 100 | 100 | 0.7 s | 0 | 11 ms |
 
 Notes:
 
@@ -84,6 +81,6 @@ Notes:
 Captured at device scale factor 2 (the full-page capture is at 1×):
 
 - desktop: `desktop-ar-home`, `desktop-en-home`, `desktop-en-offers`, `desktop-ar-partners`, `desktop-ar-service-laser`
-- mobile: `mobile-ar-home`, `mobile-en-home`, `mobile-ar-offers`, `mobile-ar-booking`
+- mobile: `mobile-ar-home`, `mobile-en-home`, `mobile-ar-offers`
 - tablet: `tablet-en-branches`
 - full page: `full-desktop-ar-home.jpg`

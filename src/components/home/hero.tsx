@@ -1,7 +1,8 @@
 import { getImageProps } from "next/image";
-import { ArrowLeft, ArrowRight, CalendarHeart, MapPin } from "lucide-react";
+import { ArrowLeft, ArrowRight, MapPin } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { ButtonLink, LiquidCurve } from "@/components/ui/primitives";
+import { ButtonLink, LiquidCurve, WhatsAppButton } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { TrustBar } from "./trust-bar";
 
 export function Hero() {
@@ -22,16 +23,13 @@ export function Hero() {
   return (
     <section aria-labelledby="hero-title" className="relative px-3 pt-4 sm:px-5">
       <div className="relative mx-auto max-w-[1320px] overflow-hidden rounded-[var(--radius-hero)] bg-blush shadow-soft">
-        {/* Image: AI-generated illustrative visual (disclosed below). Copy is live HTML. */}
+        {/* Image: AI-generated illustrative visual (disclosed in the footer). Copy is live HTML. */}
         <figure className={`relative h-[22rem] xs:h-[26rem] sm:h-[30rem] lg:absolute lg:inset-y-0 lg:h-auto ${ar ? "lg:inset-x-0" : "lg:end-0 lg:w-[64%]"}`}>
           <picture>
             <source media="(min-width: 1024px)" srcSet={desktop} sizes={ar ? "100vw" : "64vw"} />
             <source media="(max-width: 1023px)" srcSet={_m} sizes="100vw" />
             <img {...mobile} alt="" className={`size-full object-cover ${ar ? "object-[30%_30%] lg:object-[20%_30%]" : "object-[40%_30%] lg:object-[24%_30%]"}`} fetchPriority="high" />
           </picture>
-          <figcaption className="absolute bottom-3 start-3 max-w-[19rem] rounded-full bg-white/75 px-3 py-1 text-[0.6875rem] leading-4 text-muted backdrop-blur lg:bottom-auto lg:top-5 lg:start-auto lg:end-5">
-            {tc("aiDisclosure")}
-          </figcaption>
         </figure>
 
         {/* Scrim for contrast on large screens */}
@@ -52,10 +50,9 @@ export function Hero() {
             </h1>
             <p className="mt-5 max-w-xl text-base text-ink/80 sm:text-lg">{t("heroBody")}</p>
             <div className="mt-8 flex flex-col gap-3 xs:flex-row">
-              <ButtonLink href="/booking" size="lg" className="whitespace-nowrap">
-                <CalendarHeart className="size-5" aria-hidden="true" />
-                {tc("requestConsultation")}
-              </ButtonLink>
+              <WhatsAppButton href={whatsappHref(locale)} size="lg" className="whitespace-nowrap" srNote={tc("newWindow")}>
+                {tc("whatsappCta")}
+              </WhatsAppButton>
               <ButtonLink href="/services" variant="secondary" size="lg" className="whitespace-nowrap">
                 {tc("exploreServices")}
                 <Arrow className="size-4" aria-hidden="true" />
@@ -63,7 +60,7 @@ export function Hero() {
             </div>
             <p className="mt-6 inline-flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
               <MapPin className="size-4 text-pink-600" aria-hidden="true" />
-              {tc("city")} — {ar ? "المشاية · المحطة" : "El Mashaya · El Mahatta"}
+              {ar ? "المنصورة: المشاية والمحطة" : "Mansoura: El Mashaya and El Mahatta"}
               <span className="rounded-full bg-white/80 px-2.5 py-0.5 text-xs font-semibold text-burgundy ring-1 ring-line">{tc("anniversaryBadge")}</span>
             </p>
           </div>

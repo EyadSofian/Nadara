@@ -1,14 +1,16 @@
-import { CalendarHeart, Clock, MapPin, MessageCircle, Phone } from "lucide-react";
+import { Clock, MapPin, Phone } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import type { Branch } from "@/lib/data/types";
-import { ExternalLink } from "@/components/ui/primitives";
+import { ExternalLink, WhatsAppIcon } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { PreferredToggle } from "./preferred-toggle";
 
 export function BranchCard({ b, headingLevel = "h3", detailed = false }: { b: Branch; headingLevel?: "h2" | "h3"; detailed?: boolean }) {
   const t = useTranslations("branches");
   const tc = useTranslations("common");
-  const ar = useLocale() === "ar";
+  const locale = useLocale();
+  const ar = locale === "ar";
   const H = headingLevel;
   const name = ar ? b.nameAr : b.nameEn;
   return (
@@ -41,21 +43,15 @@ export function BranchCard({ b, headingLevel = "h3", detailed = false }: { b: Br
           <span>{t("landline")}</span>
           <span dir="ltr" className="tabular">{b.landline}</span>
         </a>
-        {b.whatsappUrl && (
-          <ExternalLink href={b.whatsappUrl} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-4 font-semibold text-plum ring-1 ring-line hover:ring-plum/40" srNote={tc("newWindow")}>
-            <MessageCircle className="size-4" aria-hidden="true" />
-            {tc("whatsapp")}
-          </ExternalLink>
-        )}
+        <ExternalLink href={whatsappHref(locale, name)} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-4 font-semibold text-plum ring-1 ring-line hover:ring-plum/40" srNote={tc("newWindow")}>
+          <WhatsAppIcon className="size-4" />
+          {tc("whatsapp")}
+        </ExternalLink>
         <ExternalLink href={b.mapsSearchUrl} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-4 font-semibold text-plum ring-1 ring-line hover:ring-plum/40" srNote={tc("openMapNote")}>
           <MapPin className="size-4" aria-hidden="true" />
           {tc("map")}
         </ExternalLink>
       </div>
-      <Link href={{ pathname: "/booking", query: { branch: b.id } }} className="mt-5 inline-flex min-h-11 items-center gap-2 self-start font-semibold text-pink-600 underline-offset-4 hover:underline">
-        <CalendarHeart className="size-4" aria-hidden="true" />
-        {t("bookHere")}
-      </Link>
     </article>
   );
 }

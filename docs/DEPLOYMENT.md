@@ -12,7 +12,7 @@ The site is fully static except for the locale redirect proxy. It needs no secre
 2. Framework: Next.js. Build command: `npm run build`. Install command: `npm ci`. Leave the other settings at their defaults.
 3. Under **Settings → Environment Variables**, set the following for the **Preview** environment:
    - `NEXT_PUBLIC_SITE_STAGE` = `preview`
-   - `NEXT_PUBLIC_WHATSAPP_BRANCHES` = `mashaya,station` (or empty until WhatsApp is verified)
+   - `NEXT_PUBLIC_WHATSAPP_NUMBER` = the clinic's WhatsApp number, digits only (for example `2010xxxxxxxx`)
    - `NEXT_PUBLIC_SITE_URL` is optional for previews. Without it, canonical URLs use `http://localhost:3000`, which is harmless while the site is `noindex`.
 4. Under **Settings → Git**, set the production branch to a branch that does not exist yet (for example `release`). Pushes and pull requests then create **preview** deployments only.
 

@@ -13,7 +13,6 @@ const PAGES = [
   "/partners",
   "/branches",
   "/branches/mashaya",
-  "/booking",
   "/faq",
   "/privacy",
   "/terms",
@@ -124,19 +123,17 @@ test("partners filter and marquee pause", async ({ page }) => {
   await expect(page.getByRole("button", { name: "Play motion" }).first()).toBeVisible();
 });
 
-test("booking: validation then WhatsApp/call hand-off (no data stored)", async ({ page }) => {
-  await page.goto("/en/booking");
-  await page.getByTestId("booking-submit").click();
-  await expect(page.getByTestId("booking-errors")).toContainText("Choose a branch.");
-
-  await page.getByRole("radio").first().check();
-  await page.getByTestId("booking-submit").click();
-  const ready = page.getByTestId("booking-ready");
-  await expect(ready).toBeVisible();
-  await expect(page.getByTestId("booking-call")).toHaveAttribute("href", /^tel:/);
-  const wa = page.getByTestId("booking-whatsapp");
-  await expect(wa).toHaveAttribute("href", /^https:\/\/wa\.me\/\d+\?text=/);
-  expect(page.url()).not.toContain("?");
+test("contact buttons open a WhatsApp chat with the clinic", async ({ page }) => {
+  await page.goto("/en/services/laser");
+  const ctas = page.getByTestId("whatsapp-cta");
+  expect(await ctas.count()).toBeGreaterThan(0);
+  const first = ctas.locator("visible=true").first();
+  await expect(first).toHaveAttribute("href", /^https:\/\/wa\.me\/\d+\?text=/);
+  await expect(first).toHaveAttribute("target", "_blank");
+  const serviceCta = page.getByRole("link", { name: /this service/i });
+  expect(decodeURIComponent((await serviceCta.getAttribute("href")) ?? "")).toContain("Laser");
+  const booking = await page.goto("/en/booking");
+  expect(booking?.status()).toBe(404);
 });
 
 test("mobile menu opens and closes with Escape", async ({ page, isMobile }) => {

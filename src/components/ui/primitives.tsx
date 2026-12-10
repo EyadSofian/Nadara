@@ -43,7 +43,7 @@ export function SectionHeading({
 type BtnVariant = "primary" | "secondary" | "ghost" | "light";
 
 const variants: Record<BtnVariant, string> = {
-  primary: "btn-shimmer bg-pink-600 text-white shadow-[0_10px_30px_rgba(194,0,90,0.28)] hover:bg-burgundy",
+  primary: "btn-shimmer bg-pink-600 text-white shadow-[0_6px_18px_rgba(194,0,90,0.18)] hover:bg-burgundy",
   secondary: "border border-plum/20 bg-white/80 text-plum hover:border-plum/40 hover:bg-white",
   ghost: "text-plum hover:bg-blush",
   light: "bg-white text-plum hover:bg-champagne-200",
@@ -61,6 +61,39 @@ export function ButtonLink({
   ...props
 }: ComponentProps<typeof Link> & { variant?: BtnVariant; size?: "md" | "lg" }) {
   return <Link className={`${buttonClass(variant, size)} ${className}`} {...props} />;
+}
+
+export function WhatsAppIcon(props: ComponentProps<"svg">) {
+  return (
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false" {...props}>
+      <path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.98L2 22l5.17-1.5A9.93 9.93 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.07.89.9-2.98-.2-.31a8.2 8.2 0 1 1 6.85 3.73Zm4.5-6.13c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.17-.29.19-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.22-1.46-1.37-1.7-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.31c-.23.25-.86.84-.86 2.05s.88 2.38 1 2.54c.13.17 1.73 2.64 4.2 3.7.59.26 1.05.41 1.4.52.6.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.17-.47-.29Z" />
+    </svg>
+  );
+}
+
+/** Primary contact button: opens a WhatsApp chat with the clinic in a new tab. */
+export function WhatsAppButton({
+  href,
+  children,
+  variant = "primary",
+  size = "md",
+  className = "",
+  srNote,
+}: {
+  href: string;
+  children: ReactNode;
+  variant?: BtnVariant;
+  size?: "md" | "lg";
+  className?: string;
+  srNote?: string;
+}) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={`${buttonClass(variant, size)} ${className}`} data-testid="whatsapp-cta">
+      <WhatsAppIcon className="size-5" />
+      {children}
+      {srNote && <span className="sr-only"> {srNote}</span>}
+    </a>
+  );
 }
 
 export function ExternalLink({ className = "", children, srNote, ...props }: ComponentProps<"a"> & { srNote?: string }) {
@@ -88,13 +121,11 @@ export function LiquidCurve({ className = "" }: { className?: string }) {
     <svg className={className} viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
       <defs>
         <linearGradient id="lc-g" x1="0" x2="1" y1="0" y2="0">
-          <stop offset="0" stopColor="#E90069" stopOpacity="0.18" />
-          <stop offset="0.55" stopColor="#E8C6A7" stopOpacity="0.35" />
-          <stop offset="1" stopColor="#781853" stopOpacity="0.14" />
+          <stop offset="0" stopColor="#E90069" stopOpacity="0.06" />
+          <stop offset="1" stopColor="#781853" stopOpacity="0.05" />
         </linearGradient>
       </defs>
-      <path d="M0 120 C 240 40, 420 200, 720 130 S 1200 30, 1440 110 L 1440 220 L 0 220 Z" fill="url(#lc-g)" />
-      <path d="M0 150 C 280 90, 520 220, 820 150 S 1260 80, 1440 140" fill="none" stroke="#fff" strokeOpacity="0.7" strokeWidth="1.5" />
+      <path d="M0 170 C 360 130, 1080 210, 1440 160 L 1440 220 L 0 220 Z" fill="url(#lc-g)" />
     </svg>
   );
 }

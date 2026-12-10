@@ -28,8 +28,8 @@
     "secondary_en": "Explore our services"
   },
   "about": {
-    "ar": "نضارة كلينك مركز وعيادات في المنصورة يجمع بين الجلدية والليزر والتجميل والعناية بالشعر والتغذية العلاجية وجراحة التجميل. تبدأ رحلتك بالتقييم وفهم احتياجاتك، ثم مناقشة خيارات العناية المناسبة لحالتك.",
-    "en": "Nadara Clinic in Mansoura brings together dermatology, laser, aesthetics, hair care, clinical nutrition and plastic surgery. Your visit begins with an assessment and a discussion of care options suited to your needs.",
+    "ar": "نضارة كلينك في المنصورة فيها جلدية وليزر وتجميل وعناية بالشعر وتغذية علاجية وجراحة تجميل. في أول زيارة الدكتور بيكشف ويسمعك، وبعدها بيقولك الاختيارات اللي تناسبك.",
+    "en": "Nadara Clinic in Mansoura offers dermatology, laser, aesthetics, hair care, clinical nutrition and plastic surgery. At your first visit a doctor examines you, listens, and then explains the options that suit you.",
     "source_urls": [
       "https://nadara-12-years.vercel.app/",
       "https://www.findglocal.com/EG/Mansoura/107765745062807/Nadara-clinics-%D9%85%D8%B1%D9%83%D8%B2-%D9%88-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%86%D8%B6%D8%A7%D8%B1%D8%A9"
@@ -84,8 +84,8 @@
       "id": "dermatology",
       "name_ar": "الجلدية العلاجية",
       "name_en": "Medical dermatology",
-      "description_ar": "تقييم مشكلات البشرة مثل حب الشباب والتصبغات وتحديد خطة العناية المناسبة.",
-      "description_en": "Evaluation of skin concerns such as acne and pigmentation, with a personalized care plan.",
+      "description_ar": "كشف وعلاج مشاكل البشرة زي حب الشباب والتصبغات، وبعدها خطة عناية تناسبك.",
+      "description_en": "Diagnosis and treatment for skin problems like acne and pigmentation, followed by a care plan that suits you.",
       "price_group_ids": [],
       "keywords": [
         "حب الشباب",
@@ -101,8 +101,8 @@
       "id": "laser",
       "name_ar": "الليزر وإزالة الشعر",
       "name_en": "Laser hair removal",
-      "description_ar": "جلسات إزالة الشعر بالليزر وباقات النبضات والمناطق.",
-      "description_en": "Laser hair removal sessions with pulse and treatment-area packages.",
+      "description_ar": "إزالة الشعر بالليزر بالجلسة أو بباقات النبضات والمناطق.",
+      "description_en": "Laser hair removal by the session, or in pulse and area packages.",
       "price_group_ids": [
         "laser-pulses",
         "laser-packages"
@@ -120,8 +120,8 @@
       "id": "aesthetics",
       "name_ar": "التجميل غير الجراحي",
       "name_en": "Medical aesthetics",
-      "description_ar": "استشارات الفيلر والبوتوكس والهايفو والخيوط وإجراءات نحت اللغد وفق التقييم الطبي.",
-      "description_en": "Consultations for fillers, botulinum toxin, HIFU, threads and chin contouring.",
+      "description_ar": "فيلر وبوتوكس وهايفو وخيوط ونحت اللغد، بعد ما الدكتور يكشف ويقولك المناسب.",
+      "description_en": "Fillers, botox, HIFU, threads and chin contouring, once your doctor has examined you.",
       "price_group_ids": [
         "filler",
         "botox",
@@ -140,8 +140,8 @@
       "id": "skin",
       "name_ar": "العناية وتجديد البشرة",
       "name_en": "Skin rejuvenation",
-      "description_ar": "خيارات للعناية بالبشرة وتجديدها، تُحدد بعد التقييم.",
-      "description_en": "Skin care and rejuvenation options selected after an assessment.",
+      "description_ar": "جلسات عناية وتجديد للبشرة، بنختارها بعد الكشف.",
+      "description_en": "Skin care and rejuvenation sessions, chosen after an exam.",
       "price_group_ids": [
         "fractional",
         "skin-booster",
@@ -160,8 +160,8 @@
       "id": "hair",
       "name_ar": "العناية بالشعر",
       "name_en": "Hair care",
-      "description_ar": "تقييم أسباب تساقط الشعر ومناقشة الجلسات المناسبة.",
-      "description_en": "Assessment of hair loss and discussion of appropriate care options.",
+      "description_ar": "نعرف سبب تساقط الشعر الأول، وبعدها نتكلم في الجلسات اللي تنفعك.",
+      "description_en": "We find out why your hair is falling first, then talk about the sessions that can help.",
       "price_group_ids": [
         "hair"
       ],
@@ -175,8 +175,8 @@
       "id": "nutrition",
       "name_ar": "التغذية العلاجية وتنسيق القوام",
       "name_en": "Clinical nutrition & body contouring",
-      "description_ar": "برامج تغذية حسب الحالة وخيارات تنسيق القوام وفحص InBody.",
-      "description_en": "Individual nutrition programs, body contouring options and InBody assessment.",
+      "description_ar": "برامج تغذية على حسب حالتك، وتنسيق قوام، وقياس InBody.",
+      "description_en": "Nutrition plans based on your needs, body contouring, and InBody measurement.",
       "price_group_ids": [
         "body",
         "stretch-marks"
@@ -191,8 +191,8 @@
       "id": "plastic-surgery",
       "name_ar": "جراحة التجميل",
       "name_en": "Plastic surgery",
-      "description_ar": "تخصص مذكور ضمن خدمات المركز؛ تواصل للاستفسار عن الإجراءات والأطباء المتاحين.",
-      "description_en": "Listed as a clinic specialty; contact the clinic for available procedures and clinicians.",
+      "description_ar": "من تخصصات المركز. ابعتيلنا على واتساب ونقولك الإجراءات والدكاترة المتاحين.",
+      "description_en": "One of the clinic's specialties. Message us on WhatsApp to ask about procedures and available surgeons.",
       "price_group_ids": [],
       "keywords": [],
       "source_urls": [

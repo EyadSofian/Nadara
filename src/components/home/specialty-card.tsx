@@ -22,7 +22,6 @@ export function SpecialtyCard({ s, headingLevel = "h3" }: { s: Specialty; headin
           <span className="absolute start-4 top-4 grid size-12 place-items-center rounded-2xl bg-white/85 text-burgundy shadow-soft ring-1 ring-white backdrop-blur" aria-hidden="true">
             {Icon && <Icon className="size-6" strokeWidth={1.6} />}
           </span>
-          <span className="absolute bottom-3 end-3 rounded-full bg-white/85 px-2.5 py-1 text-[0.6875rem] font-medium text-ink/80 backdrop-blur">{t("aiIllustration")}</span>
         </div>
       ) : (
         <div className="relative h-32 overflow-hidden" style={{ background: `linear-gradient(135deg, ${a}, ${b})` }} aria-hidden="true">

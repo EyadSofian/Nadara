@@ -5,7 +5,8 @@ import { Menu, Phone, X } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useState } from "react";
 import { Link, usePathname } from "@/i18n/navigation";
-import { buttonClass } from "@/components/ui/primitives";
+import { WhatsAppButton } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import type { Branch } from "@/lib/data/types";
 import { LocaleSwitch } from "./locale-switch";
 
@@ -78,9 +79,9 @@ export function MobileMenu({ links, services, branches }: { links: { href: strin
           </div>
           <div className="mt-auto flex items-center justify-between gap-3 pt-6">
             <LocaleSwitch />
-            <Link href="/booking" className={buttonClass("primary")}>
-              {t("requestConsultation")}
-            </Link>
+            <WhatsAppButton href={whatsappHref(locale)} srNote={t("newWindow")}>
+              {t("whatsappCta")}
+            </WhatsAppButton>
           </div>
         </Dialog.Content>
       </Dialog.Portal>

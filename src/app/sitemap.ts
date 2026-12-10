@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getBranches, getDoctors, getSpecialties } from "@/lib/data/clinic";
 import { siteConfig } from "@/lib/site-config";
 
-const STATIC = ["/", "/about", "/services", "/offers", "/technology", "/doctors", "/partners", "/branches", "/booking", "/faq", "/privacy", "/terms"];
+const STATIC = ["/", "/about", "/services", "/offers", "/technology", "/doctors", "/partners", "/branches", "/faq", "/privacy", "/terms"];
 
 /** Published, verified routes only (no drafts, no unverified clinicians). */
 export default function sitemap(): MetadataRoute.Sitemap {

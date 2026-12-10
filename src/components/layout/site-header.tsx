@@ -1,9 +1,9 @@
-import { CalendarHeart } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getBranches, getSpecialties } from "@/lib/data/clinic";
 import { Logo } from "@/components/ui/logo";
-import { buttonClass } from "@/components/ui/primitives";
+import { WhatsAppButton } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { LocaleSwitch } from "./locale-switch";
 import { MobileMenu } from "./mobile-menu";
 import { NavLink } from "./nav-link";
@@ -61,10 +61,9 @@ export async function SiteHeader() {
               <LocaleSwitch />
             </span>
             <span className="hidden sm:contents">
-              <Link href="/booking" className={buttonClass("primary")}>
-                <CalendarHeart className="size-4" aria-hidden="true" />
-                {tc("requestConsultation")}
-              </Link>
+              <WhatsAppButton href={whatsappHref(locale)} srNote={tc("newWindow")}>
+                {tc("whatsappCta")}
+              </WhatsAppButton>
             </span>
             <MobileMenu
               links={[{ href: "/", label: t("home") }, { href: "/services", label: t("services") }, ...links, { href: "/technology", label: t("technology") }, { href: "/faq", label: t("faq") }]}

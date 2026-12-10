@@ -12,13 +12,13 @@ export const SPECIALTY_ICONS: Record<string, LucideIcon> = {
 
 /** Soft gradient pairs per specialty for card artwork (no photos implied). */
 export const SPECIALTY_TINTS: Record<string, [string, string]> = {
-  dermatology: ["#f7e3ea", "#f4e3d3"],
-  laser: ["#f3dbe8", "#fbeef2"],
-  aesthetics: ["#f6dfe7", "#efd9e2"],
-  skin: ["#fbeae2", "#f6e3ea"],
-  hair: ["#f1e2ea", "#f7ece2"],
-  nutrition: ["#f4e8dd", "#f6e1ea"],
-  "plastic-surgery": ["#eedbe6", "#f6ebe5"],
+  dermatology: ["#fbeef3", "#fdf7fa"],
+  laser: ["#f9e8f0", "#fdf6f9"],
+  aesthetics: ["#faecf2", "#f6e6ee"],
+  skin: ["#fcf0f4", "#f8eaf0"],
+  hair: ["#f6eaf1", "#fcf5f8"],
+  nutrition: ["#f9eef3", "#f5e8ef"],
+  "plastic-surgery": ["#f4e6ee", "#fbf3f7"],
 };
 
 /**

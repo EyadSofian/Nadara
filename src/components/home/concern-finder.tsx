@@ -27,7 +27,6 @@ const norm = (s: string) =>
 export function ConcernFinder({ data }: { data: FinderData }) {
   const t = useTranslations("concerns");
   const th = useTranslations("home");
-  const tc = useTranslations("common");
   const locale = useLocale();
   const ar = locale === "ar";
   const [concern, setConcern] = useState<string>("all");
@@ -103,7 +102,6 @@ export function ConcernFinder({ data }: { data: FinderData }) {
                 {img && (
                   <div className="relative -mx-2 -mt-2 mb-4 h-36 overflow-hidden rounded-2xl bg-blush">
                     <Image src={img} alt="" fill sizes="(min-width: 1280px) 400px, (min-width: 768px) 50vw, 100vw" className="object-cover" />
-                    <span className="absolute bottom-2.5 end-2.5 rounded-full bg-white/85 px-2.5 py-1 text-[0.6875rem] font-medium text-ink/80 backdrop-blur">{tc("aiIllustration")}</span>
                   </div>
                 )}
                 <div className="flex items-center gap-3">

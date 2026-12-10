@@ -121,8 +121,6 @@ export interface Branch {
   landline: string;
   tel: string;
   landlineTel: string;
-  whatsappUrl: string | null;
-  whatsappVerified: boolean;
   mapsSearchUrl: string;
   hoursAr: string | null;
   hoursEn: string | null;

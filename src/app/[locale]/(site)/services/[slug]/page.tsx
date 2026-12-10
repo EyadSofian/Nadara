@@ -1,9 +1,10 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { CalendarHeart, Cpu, Info, MapPin, MessageCircleQuestion } from "lucide-react";
+import { Cpu, Info, MapPin, MessageCircleQuestion } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { PageHeader } from "@/components/page-header";
-import { ButtonLink, Container, Section } from "@/components/ui/primitives";
+import { ButtonLink, Container, Section, WhatsAppButton } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { PriceGroupCard } from "@/components/offers/price-group";
 import { FaqList } from "@/components/faq-list";
 import { SPECIALTY_ICONS, SPECIALTY_IMAGES } from "@/content/specialty-meta";
@@ -48,10 +49,9 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
     <>
       <PageHeader title={name} intro={ar ? s.descriptionAr : s.descriptionEn} eyebrow={t("title")} crumbs={[{ name: t("title"), path: "/services" }, { name, path: `/services/${s.id}` }]}>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href={{ pathname: "/booking", query: { service: s.id } }} size="lg">
-            <CalendarHeart className="size-5" aria-hidden="true" />
+          <WhatsAppButton href={whatsappHref(locale, name)} size="lg" srNote={tc("newWindow")}>
             {t("bookThis")}
-          </ButtonLink>
+          </WhatsAppButton>
           {groups.length > 0 && (
             <ButtonLink href={{ pathname: "/offers", query: { specialty: s.id } }} variant="secondary" size="lg">
               {t("priceLink")}
@@ -66,7 +66,6 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
             {img && (
               <figure className="relative aspect-[3/2] overflow-hidden rounded-[var(--radius-panel)] bg-blush ring-1 ring-line sm:aspect-[21/9]">
                 <Image src={img} alt="" fill priority sizes="(min-width: 1024px) 860px, 100vw" className="object-cover" />
-                <figcaption className="absolute bottom-3 end-3 rounded-full bg-white/85 px-3 py-1 text-xs font-medium text-ink/80 backdrop-blur">{tc("aiIllustration")}</figcaption>
               </figure>
             )}
             <section aria-labelledby="what">

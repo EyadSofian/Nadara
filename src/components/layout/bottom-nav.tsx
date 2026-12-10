@@ -1,16 +1,20 @@
 "use client";
 
-import { CalendarHeart, House, LayoutGrid, MapPin, Tag } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { House, LayoutGrid, MapPin, Tag } from "lucide-react";
+import { useLocale, useTranslations } from "next-intl";
+import { WhatsAppIcon } from "@/components/ui/primitives";
+import { whatsappHref } from "@/lib/whatsapp";
 import { Link, usePathname } from "@/i18n/navigation";
 
 export function BottomNav() {
   const t = useTranslations("nav");
+  const tc = useTranslations("common");
+  const locale = useLocale();
   const pathname = usePathname();
   const items = [
     { href: "/", label: t("home"), Icon: House },
     { href: "/services", label: t("services"), Icon: LayoutGrid },
-    { href: "/booking", label: t("book"), Icon: CalendarHeart, primary: true },
+    { href: "whatsapp", label: tc("whatsapp"), Icon: WhatsAppIcon, primary: true },
     { href: "/offers", label: t("offers"), Icon: Tag },
     { href: "/branches", label: t("branches"), Icon: MapPin },
   ];
@@ -19,6 +23,22 @@ export function BottomNav() {
       <ul className="glass-strong mx-auto mb-1 grid max-w-md grid-cols-5 rounded-[1.5rem] p-1.5 shadow-lift">
         {items.map(({ href, label, Icon, primary }) => {
           const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
+          if (primary) {
+            return (
+              <li key={href}>
+                <a
+                  href={whatsappHref(locale)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl bg-pink-600 text-[0.6875rem] font-semibold text-white"
+                >
+                  <Icon className="size-5" aria-hidden="true" />
+                  {label}
+                  <span className="sr-only"> {tc("newWindow")}</span>
+                </a>
+              </li>
+            );
+          }
           return (
             <li key={href}>
               <Link

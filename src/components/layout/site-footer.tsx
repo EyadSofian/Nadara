@@ -3,7 +3,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CLINIC, getBranches } from "@/lib/data/clinic";
 import { Logo } from "@/components/ui/logo";
-import { Container, ExternalLink, FacebookIcon, InstagramIcon, LiquidCurve } from "@/components/ui/primitives";
+import { Container, ExternalLink, FacebookIcon, InstagramIcon } from "@/components/ui/primitives";
 
 export async function SiteFooter() {
   const locale = (await getLocale()) as "ar" | "en";
@@ -26,7 +26,6 @@ export async function SiteFooter() {
   ];
   return (
     <footer className="plum-bg relative mt-10 overflow-hidden pb-28 text-white lg:pb-10">
-      <LiquidCurve className="pointer-events-none absolute inset-x-0 top-0 h-24 w-full rotate-180 opacity-40" />
       <Container className="relative pt-16">
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1.4fr_1fr]">
           <div>
