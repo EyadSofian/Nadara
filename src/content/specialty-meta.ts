@@ -26,6 +26,7 @@ export const SPECIALTY_TINTS: Record<string, [string, string]> = {
  * Always shown with an "AI illustration" label. Specialties without an entry keep the gradient artwork.
  */
 export const SPECIALTY_IMAGES: Partial<Record<string, string>> = {
+  dermatology: "/images/specialties/dermatology.webp",
   laser: "/images/specialties/laser.webp",
   aesthetics: "/images/specialties/aesthetics.webp",
   skin: "/images/specialties/skin.webp",
