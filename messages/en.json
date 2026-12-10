@@ -101,7 +101,7 @@
     "concernsBody": "This helps you find the right service. Your doctor decides on treatment after an exam.",
     "offersEyebrow": "Prices",
     "offersTitle": "Prices",
-    "offersBody": "These prices come from the clinic's ads. Check them with the branch before you book.",
+    "offersBody": "Check the price with the branch before you book.",
     "offersCta": "All prices",
     "doctorsEyebrow": "Medical team",
     "doctorsTitle": "Our doctors",
@@ -163,8 +163,8 @@
   },
   "offers": {
     "title": "Prices & offers",
-    "intro": "17 price lists from the clinic's ads.",
-    "notice": "These prices come from the clinic's ads and the dates are unknown, so they may have changed. Check them with the branch before you book.",
+    "intro": "17 price lists for Nadara services.",
+    "notice": "Prices can change, so check with the branch before you book.",
     "statusPending": "Guide price",
     "statusPublished": "Approved",
     "searchLabel": "Search prices",
@@ -186,7 +186,6 @@
     "results": "{groups, plural, =0 {No groups} one {# group} other {# groups}} · {rows, plural, =0 {no rows} one {# row} other {# rows}}",
     "noResults": "No prices match the current filters.",
     "item": "Service",
-    "notes": "Source notes",
     "notAvailable": "Not listed",
     "startingAt": "From {price}",
     "range": "{min} – {max}",
@@ -270,7 +269,7 @@
       },
       {
         "q": "Are the prices on the site final?",
-        "a": "No. They come from the clinic's ads and the dates are unknown, so check them with the branch first. Your doctor decides on the right session after an exam."
+        "a": "No. Prices can change, so check them with the branch first. Your doctor decides on the right session after an exam."
       },
       {
         "q": "Do I need an exam first?",

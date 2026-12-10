@@ -1,4 +1,4 @@
-import { Clock, FileText, MapPin } from "lucide-react";
+import { Clock, MapPin } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { formatEgp, formatNumber } from "@/lib/format";
 import { PACKAGE_COLUMNS, type Branch, type PriceColumn, type PriceGroup, type PriceItem } from "@/lib/data/types";
@@ -69,7 +69,6 @@ export function PriceGroupCard({
   const rows = items ?? group.items;
   const branch = group.branchId ? branches.find((b) => b.id === group.branchId) : null;
   const H = headingLevel;
-  const publicNotes = group.notes.filter((n) => n.audience === "public");
   const hasPackage = group.columns.some((c) => PACKAGE_COLUMNS.includes(c));
   const headingId = `pg-${group.id}`;
 
@@ -154,7 +153,7 @@ export function PriceGroupCard({
         ))}
       </ul>
 
-      {!compact && (hasPackage || publicNotes.length > 0) && (
+      {!compact && hasPackage && (
         <footer className="space-y-2 border-t border-line bg-ivory/60 px-5 py-4 text-sm text-muted sm:px-6">
           {hasPackage && (
             <p>
@@ -164,26 +163,8 @@ export function PriceGroupCard({
               {t("packageTotal")}
             </p>
           )}
-          {publicNotes.length > 0 && (
-            <div>
-              <p className="inline-flex items-center gap-1.5 font-semibold text-plum">
-                <FileText className="size-4" aria-hidden="true" />
-                {t("notes")}
-              </p>
-              <ul className="mt-1 list-disc space-y-1 ps-5">
-                {publicNotes.map((n) => (
-                  <li key={n.ar}>{ar ? spaceArabicWaw(n.ar) : n.en}</li>
-                ))}
-              </ul>
-            </div>
-          )}
         </footer>
       )}
     </article>
   );
-}
-
-/** Source notes glue "و" to Latin brand names ("وElement"), which breaks bidi rendering. Display-only fix. */
-function spaceArabicWaw(text: string) {
-  return text.replace(/(^|\s)و(?=[A-Za-z])/g, "$1و ");
 }
