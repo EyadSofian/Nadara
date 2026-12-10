@@ -115,7 +115,7 @@ test("Arabic search ignores diacritics", async ({ page }) => {
 
 test("home partners section is a plain scrolling list", async ({ page }) => {
   await page.goto("/en");
-  const region = page.getByRole("region", { name: /partners/i });
+  const region = page.getByRole("region", { name: "Partner names" });
   await expect(region).toContainText("Biomedica");
   await expect(page.getByRole("button", { name: /pause motion/i })).toHaveCount(0);
   await expect(page.getByText("Asmaa")).toHaveCount(0);
