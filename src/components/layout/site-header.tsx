@@ -22,7 +22,6 @@ export async function SiteHeader() {
     { href: "/about", label: t("about") },
     { href: "/offers", label: t("offers") },
     { href: "/doctors", label: t("doctors") },
-    { href: "/partners", label: t("partners") },
     { href: "/branches", label: t("branches") },
   ];
   const navCls = "inline-flex min-h-11 items-center rounded-full px-3.5 text-[0.9375rem] font-medium text-ink/80 transition-colors hover:bg-blush hover:text-plum";

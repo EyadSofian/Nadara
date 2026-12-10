@@ -10,7 +10,6 @@ const PAGES = [
   "/offers",
   "/technology",
   "/doctors",
-  "/partners",
   "/branches",
   "/branches/mashaya",
   "/faq",
@@ -114,13 +113,14 @@ test("Arabic search ignores diacritics", async ({ page }) => {
   await expect(page.getByTestId("offers-count")).not.toContainText("17");
 });
 
-test("partners filter and marquee pause", async ({ page }) => {
-  await page.goto("/en/partners");
-  await page.getByRole("button", { name: "12th anniversary" }).click();
-  await expect(page.getByTestId("partners-count")).toHaveText("7 partners");
-  const pause = page.getByRole("button", { name: "Pause motion" }).first();
-  await pause.click();
-  await expect(page.getByRole("button", { name: "Play motion" }).first()).toBeVisible();
+test("home partners section is a plain scrolling list", async ({ page }) => {
+  await page.goto("/en");
+  const region = page.getByRole("region", { name: /partners/i });
+  await expect(region).toContainText("Biomedica");
+  await expect(page.getByRole("button", { name: /pause motion/i })).toHaveCount(0);
+  await expect(page.getByText("Asmaa")).toHaveCount(0);
+  const gone = await page.goto("/en/partners");
+  expect(gone?.status()).toBe(404);
 });
 
 test("contact buttons open a WhatsApp chat with the clinic", async ({ page }) => {

@@ -20,7 +20,6 @@ export async function SiteFooter() {
     { href: "/offers", label: tn("offers") },
     { href: "/technology", label: tn("technology") },
     { href: "/doctors", label: tn("doctors") },
-    { href: "/partners", label: tn("partners") },
     { href: "/branches", label: tn("branches") },
     { href: "/faq", label: tn("faq") },
   ];
