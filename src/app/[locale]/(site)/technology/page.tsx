@@ -17,7 +17,6 @@ export async function generateMetadata() {
 
 export default async function TechnologyPage() {
   const t = await getTranslations("technology");
-  const tc = await getTranslations("common");
   const ar = (await getLocale()) === "ar";
   const groups = getPriceGroups();
   return (
@@ -31,7 +30,7 @@ export default async function TechnologyPage() {
                 <article className="flex h-full gap-5 rounded-[var(--radius-panel)] bg-white p-5 ring-1 ring-line">
                   <figure className="grid h-36 w-28 shrink-0 place-items-center overflow-hidden rounded-2xl bg-ivory ring-1 ring-line">
                     {x.image ? (
-                      <Image src={x.image} alt={`${x.name} — ${tc("posterCropDisclosure")}`} width={112} height={144} className="max-h-32 w-auto object-contain mix-blend-multiply" />
+                      <Image src={x.image} alt={x.name} width={112} height={144} className="max-h-32 w-auto object-contain mix-blend-multiply" />
                     ) : (
                       <span className="flex flex-col items-center gap-2 p-2 text-center text-[0.6875rem] text-muted">
                         <Cpu className="size-8 text-burgundy/70" aria-hidden="true" />
@@ -64,7 +63,6 @@ export default async function TechnologyPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 text-xs text-muted">{tc("posterCropDisclosure")}</p>
         </Container>
       </Section>
       <CtaBand />

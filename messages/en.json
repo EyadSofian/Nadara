@@ -42,7 +42,6 @@
     "learnMore": "Learn more",
     "confirmAvailability": "Check with the branch that it is available",
     "hoursPending": "Call the branch for opening hours",
-    "posterCropDisclosure": "Taken from the clinic's ads, not an official photo of the device.",
     "egp": "EGP",
     "pending": "Not yet confirmed by the clinic",
     "breadcrumb": "Breadcrumb",
@@ -210,7 +209,7 @@
   },
   "technology": {
     "title": "Technology",
-    "intro": "Devices mentioned in Nadara's services. The photos are taken from the clinic's ads and are not official.",
+    "intro": "The devices we use in Nadara's services.",
     "usedIn": "Used for",
     "noImage": "No photo yet"
   },

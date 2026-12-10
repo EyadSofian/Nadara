@@ -6,7 +6,6 @@ import { ButtonLink, Container, Section, SectionHeading } from "@/components/ui/
 
 export function TechStrip() {
   const t = useTranslations("home");
-  const tc = useTranslations("common");
   const ar = useLocale() === "ar";
   return (
     <Section aria-labelledby="tech-title">
@@ -31,7 +30,6 @@ export function TechStrip() {
             </li>
           ))}
         </ul>
-        <p className="mt-4 text-xs text-muted">{tc("posterCropDisclosure")}</p>
       </Container>
     </Section>
   );
