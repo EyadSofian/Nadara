@@ -6,7 +6,6 @@ import sign from "../../../public/images/gallery/clinic-sign.webp";
 
 export function AboutIntro() {
   const t = useTranslations("home");
-  const tc = useTranslations("common");
   const ta = useTranslations("about");
   const locale = useLocale();
   const steps = [
@@ -22,10 +21,6 @@ export function AboutIntro() {
             <div className="overflow-hidden rounded-[2rem] shadow-lift ring-1 ring-white">
               <Image src={sign} alt={ta("signCaption")} sizes="(min-width:1024px) 380px, 80vw" className="aspect-[4/5] w-full object-cover object-[50%_40%]" placeholder="blur" />
             </div>
-            <figcaption className="glass absolute -bottom-5 start-6 end-6 rounded-2xl px-4 py-3 text-sm">
-              <span className="block font-semibold text-plum">{ta("signCaption")}</span>
-              <span className="text-xs text-muted">{tc("authenticPhoto")}</span>
-            </figcaption>
           </figure>
         </div>
         <div className="lg:col-span-7" data-reveal>

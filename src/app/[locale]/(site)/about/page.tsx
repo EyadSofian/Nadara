@@ -19,7 +19,6 @@ export async function generateMetadata() {
 export default async function AboutPage() {
   const t = await getTranslations("about");
   const th = await getTranslations("home");
-  const tc = await getTranslations("common");
   const locale = await getLocale();
   const ar = locale === "ar";
   return (
@@ -56,9 +55,6 @@ export default async function AboutPage() {
                 <div className="overflow-hidden rounded-[1.75rem] shadow-soft ring-1 ring-line">
                   <Image src={img} alt={cap} sizes="(min-width:1024px) 240px, 45vw" className="aspect-[3/4] w-full object-cover" placeholder="blur" />
                 </div>
-                <figcaption className="mt-2 text-xs text-muted">
-                  {cap} · {tc("authenticPhoto")}
-                </figcaption>
               </figure>
             ))}
           </div>

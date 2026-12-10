@@ -43,12 +43,12 @@
     "confirmAvailability": "Check with the branch that it is available",
     "hoursPending": "Call the branch for opening hours",
     "posterCropDisclosure": "Taken from the clinic's ads, not an official photo of the device.",
-    "authenticPhoto": "Authentic photo from the clinic",
     "egp": "EGP",
     "pending": "Not yet confirmed by the clinic",
     "breadcrumb": "Breadcrumb",
     "anniversaryBadge": "12 years · October 2026",
-    "whatsappCta": "Message us on WhatsApp"
+    "whatsappCta": "Message us on WhatsApp",
+    "galleryLabel": "Photos from the clinic and the celebration"
   },
   "nav": {
     "home": "Home",
@@ -311,7 +311,7 @@
     "follow": "Follow us",
     "rights": "© {year} Nadara Clinic. All rights reserved.",
     "disclaimer": "This information describes our services and isn't a diagnosis or medical advice. Results differ from person to person, and your doctor decides whether a procedure suits you after an exam.",
-    "imageNote": "Some images are AI-made illustrations. The celebration and clinic photos are real."
+    "imageNote": "Some images are AI-made illustrations."
   },
   "notFound": {
     "title": "Page not found",

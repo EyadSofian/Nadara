@@ -42,18 +42,18 @@ export function Hero() {
           }`}
         />
 
-        <div className="relative grid lg:min-h-[clamp(620px,78vh,720px)] lg:grid-cols-12">
-          <div className="relative z-10 flex flex-col justify-center px-6 pb-10 pt-8 sm:px-10 lg:col-span-6 lg:px-14 lg:py-20">
+        <div className="relative grid grid-cols-1 lg:min-h-[clamp(620px,78vh,720px)] lg:grid-cols-12">
+          <div className="relative z-10 flex min-w-0 flex-col justify-center px-5 pb-8 pt-7 sm:px-10 lg:col-span-6 lg:px-14 lg:py-20">
             <p className="eyebrow">{t("eyebrow")}</p>
-            <h1 id="hero-title" className="mt-4 text-[2rem] font-bold leading-[1.2] text-plum xs:text-[2.25rem] sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
+            <h1 id="hero-title" className="mt-4 text-[1.875rem] font-bold leading-[1.25] text-plum xs:text-[2.25rem] sm:text-5xl lg:text-[3.25rem] xl:text-[3.75rem]">
               {t("heroTitle")}
             </h1>
             <p className="mt-5 max-w-xl text-base text-ink/80 sm:text-lg">{t("heroBody")}</p>
-            <div className="mt-8 flex flex-col gap-3 xs:flex-row">
-              <WhatsAppButton href={whatsappHref(locale)} size="lg" className="whitespace-nowrap" srNote={tc("newWindow")}>
+            <div className="mt-7 grid gap-3 sm:flex sm:flex-row">
+              <WhatsAppButton href={whatsappHref(locale)} size="lg" className="w-full sm:w-auto" srNote={tc("newWindow")}>
                 {tc("whatsappCta")}
               </WhatsAppButton>
-              <ButtonLink href="/services" variant="secondary" size="lg" className="whitespace-nowrap">
+              <ButtonLink href="/services" variant="secondary" size="lg" className="w-full sm:w-auto">
                 {tc("exploreServices")}
                 <Arrow className="size-4" aria-hidden="true" />
               </ButtonLink>

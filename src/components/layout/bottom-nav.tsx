@@ -20,7 +20,7 @@ export function BottomNav() {
   ];
   return (
     <nav aria-label={t("mobile")} className="fixed inset-x-0 bottom-0 z-40 px-3 pb-safe lg:hidden">
-      <ul className="glass-strong mx-auto mb-1 grid max-w-md grid-cols-5 rounded-[1.5rem] p-1.5 shadow-lift">
+      <ul className="glass-strong mx-auto mb-1 grid max-w-md grid-cols-5 gap-1 rounded-[1.5rem] p-1.5 shadow-lift">
         {items.map(({ href, label, Icon, primary }) => {
           const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
           if (primary) {
@@ -45,11 +45,12 @@ export function BottomNav() {
                 href={href}
                 aria-current={active ? "page" : undefined}
                 className={`flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-[0.6875rem] font-semibold transition-colors ${
-                  primary ? "bg-pink-600 text-white" : active ? "bg-blush text-plum" : "text-muted hover:text-plum"
+                  primary ? "bg-pink-600 text-white" : active ? "text-pink-600" : "text-muted hover:text-plum"
                 }`}
               >
                 <Icon className="size-5" aria-hidden="true" />
                 {label}
+                <span aria-hidden="true" className={`mt-0.5 h-1 w-4 rounded-full ${active ? "bg-pink-600" : "bg-transparent"}`} />
               </Link>
             </li>
           );

@@ -28,7 +28,7 @@ export function Gallery({ limit }: { limit?: number }) {
   const ar = useLocale() === "ar";
   const photos = limit ? GALLERY.slice(0, limit) : GALLERY;
   return (
-    <ul className="snap-row -mx-5 flex gap-4 overflow-x-auto px-5 pb-4 sm:-mx-8 sm:px-8" tabIndex={0} aria-label={t("authenticPhoto")}>
+    <ul className="snap-row -mx-5 flex gap-4 overflow-x-auto px-5 pb-4 sm:-mx-8 sm:px-8" tabIndex={0} aria-label={t("galleryLabel")}>
       {photos.map((p) => (
         <li key={p.src} className="w-56 shrink-0 sm:w-64">
           <figure>
@@ -67,7 +67,6 @@ export function Anniversary() {
           <Timeline />
         </div>
         <h3 className="mt-12 text-lg font-semibold text-plum">{t("galleryTitle")}</h3>
-        <p className="mt-1 text-sm text-muted">{tc("authenticPhoto")}</p>
         <div className="mt-5">
           <Gallery />
         </div>
