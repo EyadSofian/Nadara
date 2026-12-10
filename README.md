@@ -5,7 +5,7 @@ Visitor-facing only: there is no admin panel, database or stored form data. All 
 is read at build time from `data/*.json` and `messages/*.json`.
 
 > **Status: preview.** Prices, medical copy, images and legal text await clinic approval.
-> Preview builds are `noindex` and show a preview banner. See
+> Preview builds are `noindex` and blocked in `robots.txt`. See
 > [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) before any public release.
 
 ## Stack
@@ -49,7 +49,7 @@ All variables are optional and public (`NEXT_PUBLIC_*`). There are **no secrets*
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_STAGE` | `preview` | `preview` sets `noindex` everywhere, blocks crawlers in `robots.txt` and shows the preview banner. Set it to `production` **only after clinic approval**. |
+| `NEXT_PUBLIC_SITE_STAGE` | `preview` | `preview` sets `noindex` everywhere and blocks crawlers in `robots.txt`. Set it to `production` **only after clinic approval**. |
 | `NEXT_PUBLIC_SITE_URL` | `http://localhost:3000` | Absolute origin for canonical URLs, hreflang, the sitemap, Open Graph and JSON-LD. |
 | `NEXT_PUBLIC_WHATSAPP_BRANCHES` | `mashaya,station` | Branch ids whose WhatsApp click-to-chat links are shown. The numbers are public, but WhatsApp activation is unconfirmed. Set it to an empty string to hide WhatsApp everywhere. |
 | `NEXT_PUBLIC_GA_ID` | unset | GA4 measurement id. When unset, no analytics code ships and no consent banner shows. When set, GA loads only after the visitor accepts the consent banner, and the CSP allows Google's hosts. |

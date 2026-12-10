@@ -49,7 +49,6 @@
     "egp": "EGP",
     "pending": "Pending clinic confirmation",
     "breadcrumb": "Breadcrumb",
-    "previewBanner": "Preview build — content and prices are awaiting clinic approval before launch.",
     "anniversaryBadge": "12 years · October 2026"
   },
   "nav": {
@@ -66,8 +65,7 @@
     "allServices": "All services",
     "servicesMenu": "Services menu",
     "primary": "Primary navigation",
-    "mobile": "Bottom navigation",
-    "utility": "Quick contact information"
+    "mobile": "Bottom navigation"
   },
   "home": {
     "eyebrow": "Nadara Clinic · Mansoura",

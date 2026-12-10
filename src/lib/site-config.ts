@@ -1,6 +1,6 @@
 /**
  * Release switches. Defaults keep the site in protected "preview" mode:
- * noindex everywhere and a visible preview notice. Production release requires
+ * noindex everywhere and robots.txt disallows crawling. Production release requires
  * clinic approval of prices, claims, images and legal text (see docs/LAUNCH_CHECKLIST.md).
  */
 const stage = process.env.NEXT_PUBLIC_SITE_STAGE === "production" ? "production" : "preview";

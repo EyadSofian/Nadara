@@ -1,6 +1,6 @@
 # Launch checklist and missing content
 
-Public release requires **clinic approval** of everything below. Until then, the site runs with `NEXT_PUBLIC_SITE_STAGE=preview`: it is `noindex`, `robots.txt` disallows crawling, and a preview banner shows.
+Public release requires **clinic approval** of everything below. Until then, the site runs with `NEXT_PUBLIC_SITE_STAGE=preview`: it is `noindex` and `robots.txt` disallows crawling.
 
 Never deploy over `https://nadara-12-years.vercel.app/`. That URL is the anniversary site.
 

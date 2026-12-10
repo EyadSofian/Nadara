@@ -2,7 +2,6 @@ import { getTranslations } from "next-intl/server";
 import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { BottomNav } from "@/components/layout/bottom-nav";
-import { PreviewBanner } from "@/components/layout/preview-banner";
 import { ConsentBanner } from "@/components/layout/consent-banner";
 import { RevealObserver } from "@/components/ui/reveal-observer";
 import { siteConfig } from "@/lib/site-config";
@@ -17,7 +16,6 @@ export default async function SiteLayout({ children }: LayoutProps<"/[locale]">)
       >
         {t("skip")}
       </a>
-      {siteConfig.isPreview && <PreviewBanner />}
       <SiteHeader />
       <main id="main" tabIndex={-1} className="outline-none">
         {children}

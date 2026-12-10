@@ -1,10 +1,9 @@
-import { CalendarHeart, MapPin } from "lucide-react";
+import { CalendarHeart } from "lucide-react";
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getBranches, getSpecialties } from "@/lib/data/clinic";
 import { Logo } from "@/components/ui/logo";
 import { buttonClass } from "@/components/ui/primitives";
-import { BranchQuick } from "./branch-quick";
 import { LocaleSwitch } from "./locale-switch";
 import { MobileMenu } from "./mobile-menu";
 import { NavLink } from "./nav-link";
@@ -30,18 +29,6 @@ export async function SiteHeader() {
 
   return (
     <>
-      <div className="plum-bg hidden text-white lg:block" role="region" aria-label={t("utility")}>
-        <div className="mx-auto flex h-11 max-w-[1320px] items-center justify-between px-8 text-sm">
-          <p className="inline-flex items-center gap-2 text-white/85">
-            <MapPin className="size-4 text-champagne" aria-hidden="true" />
-            {tc("city")} · {branches.map((b) => (ar ? b.nameAr : b.nameEn)).join(" · ")}
-          </p>
-          <div className="flex items-center gap-4">
-            <span className="rounded-full bg-white/10 px-3 py-1 text-xs text-champagne-200">{tc("anniversaryBadge")}</span>
-            <BranchQuick branches={branches} />
-          </div>
-        </div>
-      </div>
       <header className="sticky top-0 z-50 px-3 pt-3 sm:px-5">
         <div className="glass glass-sheen mx-auto flex h-[var(--header-h)] max-w-[1320px] items-center justify-between gap-3 rounded-[1.5rem] ps-4 pe-2 sm:ps-5 sm:pe-3">
           <Link href="/" className="shrink-0 rounded-xl" aria-label={`${tc("city")} — ${t("home")}`}>
